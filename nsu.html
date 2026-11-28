@@ -131,9 +131,10 @@ html:not([data-theme="dark"]) input::placeholder{color:#66756f}
 @media(max-width:600px){.rh{display:none!important}}
 </style>
 <style id="nsu-redx-css">/* red delete crosses */html body .x{color:#ff6b6b;font-size:1.6rem;font-weight:600}html body .x:hover{background:rgba(255,107,107,.15)}html:not([data-theme="dark"]) body .x{color:#d32f2f}html:not([data-theme="dark"]) body .x:hover{background:rgba(211,47,47,.1)}</style>
-</head><body>
+<link rel="stylesheet" href="cursor.css?v=150623">
+<style id="btn-fix">.back{display:inline-flex;align-items:center;gap:.4rem;padding:.4rem 1rem;min-height:2.6rem;background:var(--b3);color:#000;border:2px solid var(--b3);font:700 .85rem 'Outfit',system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;text-decoration:none;border-radius:0}.back:hover,.back:focus-visible{background:transparent;color:var(--b3);outline:none}html:not([data-theme="dark"]) .back{color:#fff}html:not([data-theme="dark"]) .back:hover,html:not([data-theme="dark"]) .back:focus-visible{color:var(--b3)}.tbtn{padding:.4rem;width:2.6rem;justify-content:center}.tbtn svg{width:18px;height:18px}</style></head><body>
 <div class="wrap">
-<div class="topbar"><a class="back" href="index.html">&larr; Back to portfolio</a><button class="tbtn" id="themebtn" type="button" aria-pressed="false"><span class="ti"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span><span class="tl">Dark mode</span></button></div>
+<div class="topbar"><a class="back" href="index.html">&larr; Back to portfolio</a><button class="tbtn" id="themebtn" type="button" aria-pressed="false" aria-label="Switch to dark mode" title="Dark mode"><span class="ti"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span></button></div>
 <header><h1>NSU CGPA Calculator</h1><p class="priv"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Nothing is saved, so chill bhai</p></header>
 <div class="grid">
 <div class="col">
@@ -224,8 +225,9 @@ var sun='<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="cur
 function paint(t){d.setAttribute('data-theme',t);var dark=t==='dark';
  b.setAttribute('aria-pressed',dark?'true':'false');
  b.querySelector('.ti').innerHTML=dark?sun:moon;
- b.querySelector('.tl').textContent=dark?'Light mode':'Dark mode'}
+ b.setAttribute('aria-label',dark?'Switch to light mode':'Switch to dark mode');b.title=dark?'Light mode':'Dark mode'}
 b.addEventListener('click',function(){paint(d.getAttribute('data-theme')==='dark'?'light':'dark')});
 paint('light');
 })();</script>
+<script src="cursor.js?v=150623"></script>
 </body></html>

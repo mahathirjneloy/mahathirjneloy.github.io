@@ -128,3 +128,11 @@ html:not([data-theme="dark"]) .words div{box-shadow:0 1px 2px rgba(6,78,59,.06)}
 html:not([data-theme="dark"]) #totop{background:#fff;color:#047857;border-color:rgba(4,120,87,.6)}
 html:not([data-theme="dark"]) #totop:hover,
 html:not([data-theme="dark"]) #totop:focus-visible{background:#047857;border-color:#047857;color:#fff}
+
+/* nsu-btn-fix */
+.back{display:inline-flex;align-items:center;gap:.4rem;padding:.4rem 1rem;min-height:2.6rem;background:var(--g);color:#000;border:2px solid var(--g);font:700 .85rem 'Outfit',system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;text-decoration:none;border-radius:0}
+.back:hover,.back:focus-visible{background:transparent;color:var(--g);outline:none}
+html:not([data-theme="dark"]) .back{color:#fff}
+html:not([data-theme="dark"]) .back:hover,html:not([data-theme="dark"]) .back:focus-visible{color:var(--g)}
+.tbtn{padding:.4rem;width:2.6rem;justify-content:center}
+.tbtn svg{width:18px;height:18px}

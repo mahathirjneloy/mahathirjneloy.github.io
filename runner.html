@@ -348,7 +348,8 @@ try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().
  html body.mj-play #lb,html body.mj-play #lb.open{display:none!important}
 }
 </style>
-<style id="reduce-motion-fix">@media(prefers-reduced-motion:reduce){.ov,.ov *,.go,.sk,.shopb,#podium *,#podium *::after{animation:none!important}}</style></head><body>
+<style id="reduce-motion-fix">@media(prefers-reduced-motion:reduce){.ov,.ov *,.go,.sk,.shopb,#podium *,#podium *::after{animation:none!important}}</style><link rel="stylesheet" href="cursor.css?v=150623">
+</head><body>
 <div class="wrap"><a class="back" href="moja.html">&larr; All games</a>
 <div class="card">
   <div class="hd">
@@ -1190,4 +1191,5 @@ new MutationObserver(function(){if(mq.matches&&lb.classList.contains('open'))lb.
 var pod=document.getElementById('podium');
 if(pod)pod.addEventListener('click',function(){if(mq.matches)lb.scrollIntoView({behavior:'smooth',block:'start'})});
 })();</script>
+<script src="cursor.js?v=150623"></script>
 </body></html>

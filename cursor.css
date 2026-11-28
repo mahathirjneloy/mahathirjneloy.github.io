@@ -1,0 +1,22 @@
+/* nsu-cursor: custom pointer shared by every page */
+#cur{--cf:#04100b;--cs:#34d399;--cg:rgba(52,211,153,.7);position:fixed;left:0;top:0;width:24px;height:28px;z-index:2147483000;pointer-events:none;opacity:0;transition:opacity .2s;display:none;will-change:transform}
+html[data-theme="light"] #cur{--cf:#ffffff;--cs:#047857;--cg:rgba(4,120,87,.4)}
+.nocur #cur{display:block}
+.nocur,.nocur *{cursor:none!important}
+.nocur textarea,.nocur [contenteditable="true"],.nocur input:not([type]),.nocur input[type=text],.nocur input[type=search],.nocur input[type=number],.nocur input[type=email],.nocur input[type=tel],.nocur input[type=url],.nocur input[type=password]{cursor:text!important}
+#cur.on{opacity:1}
+#cur.txt{opacity:0}
+#cur svg{display:block;width:24px;height:28px;overflow:visible;filter:drop-shadow(0 0 5px var(--cg));transform-origin:2px 2px;transition:transform .15s}
+#cur .body{fill:var(--cf);stroke:var(--cs);stroke-width:1.6;stroke-linejoin:round}
+#cur .pin{stroke:var(--cs);stroke-width:1.2;stroke-linecap:round;opacity:.85}
+#cur .trace{stroke:var(--cs);stroke-width:.9;stroke-linecap:round;opacity:.7}
+#cur .via{fill:var(--cs)}
+#cur .ring{fill:none;stroke:var(--cs);stroke-width:1.1;stroke-dasharray:3 3;opacity:0;transform-box:fill-box;transform-origin:center;transition:opacity .15s}
+#cur.hot svg{transform:scale(1.12)}
+#cur.hot .body{fill:var(--cs)}
+#cur.hot .trace{stroke:var(--cf);opacity:.85}
+#cur.hot .via{fill:var(--cf)}
+#cur.hot .ring{opacity:.9;animation:nsucurspin 3s linear infinite}
+#cur.down svg{transform:scale(.86)}
+@keyframes nsucurspin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){#cur.hot .ring{animation:none}#cur svg{transition:none}}
