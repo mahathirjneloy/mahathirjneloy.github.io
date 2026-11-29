@@ -1,0 +1,6 @@
+Put your three photos in this folder with these exact names:
+  hardware.jpg   (Hardware checkpoint)
+  code.jpg       (Code checkpoint)
+  people.jpg     (People checkpoint)
+.png or .webp also work. Best size: landscape 16:9, about 1600 x 900.
+Until a photo is here, the page shows a labelled placeholder.

@@ -225,7 +225,7 @@ header.nav-hide .bar::before{animation-play-state:paused}
 .about::before{content:'U' counter(u);position:absolute;right:1.4rem;bottom:1.1rem;z-index:0;pointer-events:none;font:600 .62rem var(--mono);letter-spacing:.16em;color:rgba(52,211,153,.32)}
 /* Contact: traces fading in from the glow side, corner via-dots + "J1" label on the form card */
 .cpanel::before{content:'';position:absolute;inset:0;z-index:0;pointer-events:none;background:var(--pcb) 0 0/220px 220px;opacity:.13;-webkit-mask-image:linear-gradient(115deg,#000000 0%,rgba(0,0,0,.5) 35%,transparent 70%);mask-image:linear-gradient(115deg,#000000 0%,rgba(0,0,0,.5) 35%,transparent 70%)}
-.fcard{background-image:radial-gradient(circle,rgba(52,211,153,.45) 0 1.8px,transparent 2.4px),radial-gradient(circle,rgba(52,211,153,.45) 0 1.8px,transparent 2.4px),radial-gradient(circle,rgba(52,211,153,.45) 0 1.8px,transparent 2.4px),radial-gradient(circle,rgba(52,211,153,.45) 0 1.8px,transparent 2.4px);background-repeat:no-repeat;background-size:8px 8px;background-position:10px 10px,right 10px top 10px,10px bottom 10px,right 10px bottom 10px}
+
 .fcard::before{content:'J1';position:absolute;right:1.6rem;top:.8rem;pointer-events:none;font:600 .62rem var(--mono);letter-spacing:.16em;color:rgba(52,211,153,.32)}
 /* ===== Subtle EEE vibe: Projects + Leadership ===== */
 #projects,#experience{position:relative;overflow:hidden}
@@ -233,7 +233,7 @@ header.nav-hide .bar::before{animation-play-state:paused}
 #projects::before,#experience::before{content:'';position:absolute;inset:0;z-index:0;pointer-events:none;background:var(--pcb) 0 0/220px 220px;opacity:.1;-webkit-mask-image:radial-gradient(ellipse 80% 62% at 50% 50%,#000000 28%,transparent 100%);mask-image:radial-gradient(ellipse 80% 62% at 50% 50%,#000000 28%,transparent 100%)}
 #experience::before{background-position:110px 60px}
 /* corner via-dots on the project card and the leadership cards */
-.proj.card,.xc.card{background-image:radial-gradient(circle,rgba(52,211,153,.45) 0 1.8px,transparent 2.4px),radial-gradient(circle,rgba(52,211,153,.45) 0 1.8px,transparent 2.4px),radial-gradient(circle,rgba(52,211,153,.45) 0 1.8px,transparent 2.4px),radial-gradient(circle,rgba(52,211,153,.45) 0 1.8px,transparent 2.4px),var(--gl);background-repeat:no-repeat;background-size:8px 8px,8px 8px,8px 8px,8px 8px,auto;background-position:12px 12px,right 12px top 12px,12px bottom 12px,right 12px bottom 12px,0 0}
+.proj.card,.xc.card{background-image:var(--gl)}
 /* silkscreen labels */
 #experience .wrap{counter-reset:x}
 .xc{counter-increment:x}
@@ -255,14 +255,14 @@ header.nav-hide .bar::before{animation-play-state:paused}
 /* ===== Subtle EEE vibe: Hero + Top bar + Footer ===== */
 /* Hero: traces fading in from two corners + corner via-dots */
 #heropanel::before{content:'';position:absolute;inset:0;z-index:0;pointer-events:none;background:var(--pcb) 0 0/220px 220px;opacity:.14;-webkit-mask-image:radial-gradient(ellipse 80% 90% at 0% 100%,#000000 20%,transparent 75%),radial-gradient(ellipse 45% 55% at 100% 0%,#000000 10%,transparent 100%);mask-image:radial-gradient(ellipse 80% 90% at 0% 100%,#000000 20%,transparent 75%),radial-gradient(ellipse 45% 55% at 100% 0%,#000000 10%,transparent 100%)}
-#heropanel{background-image:radial-gradient(circle,rgba(52,211,153,.45) 0 1.8px,transparent 2.4px),radial-gradient(circle,rgba(52,211,153,.45) 0 1.8px,transparent 2.4px),radial-gradient(circle,rgba(52,211,153,.45) 0 1.8px,transparent 2.4px),radial-gradient(circle,rgba(52,211,153,.45) 0 1.8px,transparent 2.4px),linear-gradient(155deg,rgba(255,255,255,.03),transparent 45%);background-repeat:no-repeat;background-size:8px 8px,8px 8px,8px 8px,8px 8px,auto;background-position:18px 18px,right 18px top 18px,left 18px bottom 18px,right 18px bottom 18px,0 0}
+#heropanel{background-image:linear-gradient(155deg,rgba(255,255,255,.03),transparent 45%)}
 /* Top bar: a trace stub between the name and the links (wide screens only) */
 @media(min-width:1100px){.bar{background-image:var(--stub),radial-gradient(rgba(52,211,153,.13) 1px,transparent 1.2px);background-repeat:no-repeat,repeat;background-size:80px 28px,14px 14px;background-position:17rem center,0 0}}
 /* Footer: traces behind the counters + via-dots on each counter box */
 footer{position:relative;overflow:hidden}
 footer .wrap{position:relative;z-index:1}
 footer::before{content:'';position:absolute;inset:0;z-index:0;pointer-events:none;background:var(--pcb) 0 0/220px 220px;opacity:.11;-webkit-mask-image:radial-gradient(ellipse 60% 85% at 50% 40%,#000000 25%,transparent 100%);mask-image:radial-gradient(ellipse 60% 85% at 50% 40%,#000000 25%,transparent 100%)}
-.stat{background-image:radial-gradient(circle,rgba(52,211,153,.45) 0 1.8px,transparent 2.4px),radial-gradient(circle,rgba(52,211,153,.45) 0 1.8px,transparent 2.4px),radial-gradient(circle,rgba(52,211,153,.45) 0 1.8px,transparent 2.4px),radial-gradient(circle,rgba(52,211,153,.45) 0 1.8px,transparent 2.4px);background-repeat:no-repeat;background-size:7px 7px;background-position:8px 8px,right 8px top 8px,left 8px bottom 8px,right 8px bottom 8px}
+
 /* ===== NoobLab: live line-follower simulation ===== */
 .lfr{flex:0 1 27rem;min-width:min(100%,18rem);align-self:center;margin:0 auto;border-radius:1.25rem;overflow:hidden;background:#020605;border:1px solid rgba(52,211,153,.28);box-shadow:0 0 34px -14px rgba(52,211,153,.55);font:.65rem var(--mono);color:var(--mut)}
 @media(max-width:899px){.lfr{flex:1 1 100%}}
@@ -398,7 +398,7 @@ footer{font:500 .92rem var(--mono)}
 <link rel="stylesheet" href="cursor.css?v=150623">
 <style id="light-native">
 /* light-native: the whole page is light (hero, leadership, simulation, photo viewer). Dark mode is not touched. */
-html:not([data-theme="dark"]) #heropanel{--edge:rgba(4,120,87,.32);background-color:#fff!important;border-color:rgba(4,120,87,.32);box-shadow:var(--gs),0 34px 70px -48px rgba(4,120,87,.6);background-image:linear-gradient(to top right,transparent calc(50% + .5px),var(--edge) calc(50% + .5px),var(--edge) calc(50% + 4px),transparent calc(50% + 4px)),radial-gradient(circle,rgba(4,120,87,.4) 0 1.8px,transparent 2.4px),radial-gradient(circle,rgba(4,120,87,.4) 0 1.8px,transparent 2.4px),radial-gradient(circle,rgba(4,120,87,.4) 0 1.8px,transparent 2.4px),radial-gradient(circle,rgba(4,120,87,.4) 0 1.8px,transparent 2.4px),linear-gradient(155deg,#fff,#f0f8f4 55%,#e3f3ea);background-repeat:no-repeat;background-size:1.6rem 1.6rem,8px 8px,8px 8px,8px 8px,8px 8px,auto;background-position:right top,18px 18px,right 18px top 18px,left 18px bottom 18px,right 18px bottom 18px,0 0}
+html:not([data-theme="dark"]) #heropanel{--edge:rgba(4,120,87,.32);background-color:#fff!important;border-color:rgba(4,120,87,.32);box-shadow:var(--gs),0 34px 70px -48px rgba(4,120,87,.6);background-image:linear-gradient(to top right,transparent calc(50% + .5px),var(--edge) calc(50% + .5px),var(--edge) calc(50% + 4px),transparent calc(50% + 4px)),linear-gradient(155deg,#fff,#f0f8f4 55%,#e3f3ea);background-repeat:no-repeat;background-size:1.6rem 1.6rem,auto;background-position:right top,0 0}
 html:not([data-theme="dark"]) #heropanel::after{background:radial-gradient(ellipse 34% 52% at 75% 50%,rgba(16,185,129,.16),rgba(16,185,129,.05) 48%,transparent 74%)}
 @media(max-width:767px){html:not([data-theme="dark"]) #heropanel::after{background:radial-gradient(ellipse 70% 30% at 50% 84%,rgba(16,185,129,.16),rgba(16,185,129,.05) 48%,transparent 74%)}}
 html:not([data-theme="dark"]) h1{color:#0b1512;text-shadow:none}
@@ -422,6 +422,95 @@ html:not([data-theme="dark"]) :is(.card,.cpanel){--edge:rgba(4,120,87,.32)}
 html:not([data-theme="dark"]) .card:hover{--edge:#047857}
 html:not([data-theme="dark"]) :is(.card,.cpanel)::after{display:block!important;content:"";position:absolute;inset:0 0 auto auto;width:1.6rem;height:1.6rem;padding:0;border-radius:0;pointer-events:none;z-index:3;-webkit-mask:none;mask:none;background:linear-gradient(to top right,transparent calc(50% + .5px),var(--edge) calc(50% + .5px),var(--edge) calc(50% + 4px),transparent calc(50% + 4px))}
 html:not([data-theme="dark"])::before{opacity:.16;filter:brightness(.75)}
+</style><style id="lead-cards">
+/* lead-cards: main branch card on top, three chapter cards side by side, one colour each */
+.chap{display:grid;gap:1.25rem;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.chap{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.xc-sb{--lc:#1b8fc9;--lt:#0b6fa3}
+.ch-ias{--lc:#15a05a;--lt:#0f7a43}
+.ch-wie{--lc:#7b3fa0;--lt:#6f2c91}
+.ch-pes{--lc:#d97706;--lt:#a85a00}
+html[data-theme="dark"] .xc-sb{--lt:#5cc0f2}
+html[data-theme="dark"] .ch-ias{--lt:#4ade80}
+html[data-theme="dark"] .ch-wie{--lt:#c58bea}
+html[data-theme="dark"] .ch-pes{--lt:#fbbf24}
+.card.xc.xc-sb,.card.xc.ch{border:2px solid var(--lc);border-top-width:6px;--edge:var(--lc);background-image:linear-gradient(color-mix(in srgb,var(--lc) 9%,transparent),transparent 45%),var(--gl)}
+.card.xc.xc-sb:hover,.card.xc.ch:hover{border-color:var(--lc);--edge:var(--lc)}
+.card.xc.ch{display:flex;flex-direction:column;flex-wrap:nowrap;justify-content:flex-start;gap:.7rem;padding:1.25rem 1.35rem}
+.card.xc-sb .org,.card.ch .org{color:var(--lt)}
+.card.xc-sb .tl,.card.ch .tl{border-left-color:var(--lc)}
+.card.xc-sb .tl>div::before,.card.ch .tl>div::before{border-color:var(--lc)}
+.lg{flex:none;align-self:flex-start;display:flex;align-items:center;justify-content:center;height:5.25rem;min-width:5.25rem;padding:.35rem;background:#fff;border:2px solid var(--lc);border-radius:.9rem;overflow:hidden}
+.lg img{display:block;height:100%;width:auto;max-width:12rem;object-fit:contain}
+.lg-sb{height:5rem;width:5rem;min-width:0;padding:0}
+.lg-sb img{width:100%;height:100%;object-fit:cover}
+.card.ch h3{font-size:1.08rem;line-height:1.3}
+.card.ch .org{font-size:.95rem;margin-top:0}
+.card.ch .tl{margin-top:.2rem;gap:.7rem}
+</style><style id="nl-card">
+/* nl-card: NoobLab card styled like the IEEE lead cards */
+.xc-nl{--lc:#1f8bf0;--lt:#0b63b8}
+html[data-theme="dark"] .xc-nl{--lt:#6cb8ff}
+.card.xc.xc-nl{border:2px solid var(--lc);border-top-width:6px;--edge:var(--lc);background-image:linear-gradient(color-mix(in srgb,var(--lc) 9%,transparent),transparent 45%),var(--gl)}
+.card.xc.xc-nl:hover{border-color:var(--lc);--edge:var(--lc)}
+.card.xc-nl .org{color:var(--lt);line-height:1.5}
+.lg-nl{height:6rem;min-width:0;padding:0;background:#020a24}
+.lg-nl img{height:100%;width:auto;max-width:none;object-fit:cover}
+</style><style id="lfc-css">
+/* lfc: compact line follower path (three small cards on one track) */
+#about{padding-bottom:3rem}
+.lfc{--lfc-bg:#fff;--lfc-robot:#f1faf6;position:relative;padding:.25rem 0 0}
+html[data-theme="dark"] .lfc{--lfc-bg:#050a07;--lfc-robot:#0b1a14}
+.lfc-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;position:relative;z-index:1}
+.lfc-cp{display:flex;flex-direction:column;min-width:0}
+/* plain straight track, only shown until the script draws the real one */
+.lfc::before{content:'';position:absolute;left:0;right:0;top:1.6rem;height:3px;margin-top:-1.5px;background:color-mix(in srgb,var(--b3) 45%,transparent);z-index:0}
+.lfc-js::before{display:none}
+.lfc-svg{position:absolute;left:0;top:0;z-index:0;pointer-events:none;overflow:visible}
+.lfc-halo{fill:none;stroke:var(--b3);stroke-width:9;opacity:.12}
+.lfc-base{fill:none;stroke:color-mix(in srgb,var(--b3) 32%,transparent);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.lfc-lit{fill:none;stroke:var(--b3);stroke-width:3;stroke-linejoin:round}
+.lfc-pad{fill:var(--lfc-bg);stroke:var(--b3);stroke-width:2.2}
+.lfc-node{align-self:center;position:relative;z-index:1;flex:none;width:1.5rem;height:1.5rem;margin:.1rem 0 .75rem;border-radius:50%;background:var(--lfc-bg);border:2px solid color-mix(in srgb,var(--b3) 45%,transparent);transition:border-color .4s,box-shadow .4s}
+.lfc-node::after{content:'';position:absolute;inset:.3rem;border-radius:50%;background:color-mix(in srgb,var(--b3) 30%,transparent);transition:background .4s}
+.lfc-cp.on .lfc-node{border-color:var(--b3);box-shadow:0 0 0 .3rem color-mix(in srgb,var(--b3) 16%,transparent)}
+.lfc-cp.on .lfc-node::after{background:var(--b3)}
+.card.lfc-card{flex:1;padding:1.1rem 1.2rem 1.2rem;transition:opacity .5s ease,border-color .3s,box-shadow .3s}
+.lfc-head{display:flex;align-items:center;gap:.9rem;margin-bottom:.7rem}
+.lfc-card h3{font-size:1.25rem;font-weight:600;color:#ffffff;margin:0}
+.lfc-card p{font-size:.96rem;font-weight:400;line-height:1.6;color:var(--txt)}
+html[data-theme="dark"] .lfc-card p{color:#e1f0ea}
+.lfc-photo{position:relative;flex:none;margin:0;width:7rem;aspect-ratio:4/3;overflow:hidden;border:2px solid rgba(52,211,153,.3);background:var(--card)}
+html:not([data-theme="dark"]) .lfc-photo{border-color:rgba(4,120,87,.34);background:#fff}
+.lfc-ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.2rem;padding:.25rem;text-align:center;color:var(--mut);background:color-mix(in srgb,var(--b3) 7%,transparent)}
+.lfc-ph svg{width:1.3rem;height:1.3rem;color:var(--b3)}
+.lfc-ph span{font:600 .58rem var(--mono);letter-spacing:.02em;color:var(--b3);word-break:normal;white-space:nowrap}
+.lfc-photo img{display:none;position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.lfc-photo.has img{display:block}
+.lfc-photo.has .lfc-ph{display:none}
+/* cards stay in place but dim until the robot reaches them */
+.lfc-js:not(.lfc-static) .lfc-cp:not(.on) .lfc-card{opacity:.5}
+/* robot */
+.lfc-bot{position:absolute;left:0;top:0;z-index:3;width:26px;height:35px;pointer-events:none;will-change:transform;opacity:0;transition:opacity .3s}
+.lfc-js .lfc-bot{opacity:1}
+.lfc-static .lfc-bot{display:none}
+.lfc-bot svg{display:block;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 2px 3px rgba(0,0,0,.28))}
+.rb-body{fill:var(--lfc-robot);stroke:var(--b3);stroke-width:1.8}
+.rb-wheel{fill:#17231e;stroke:var(--b3);stroke-width:.9}
+.rb-bar{fill:#17231e;stroke:var(--b3);stroke-width:.9}
+.rb-led{fill:var(--b3)}
+.rb-chip{fill:none;stroke:var(--b3);stroke-width:1.2}
+.rb-trace{fill:none;stroke:var(--b3);stroke-width:1.1;stroke-linecap:round;opacity:.7}
+@media(max-width:767px){
+.lfc-list{grid-template-columns:minmax(0,1fr);gap:1rem}
+.lfc .lfc-cp{display:grid;grid-template-columns:2.2rem minmax(0,1fr);align-items:start}
+.lfc .lfc-node{grid-column:1;grid-row:1;align-self:start;justify-self:center;margin:1.55rem 0 0}
+.lfc .lfc-card{grid-column:2;grid-row:1;padding:1rem}
+.lfc-photo{width:6.4rem}
+.lfc::before{left:1.1rem;right:auto;top:0;bottom:0;width:3px;height:auto;margin:0 0 0 -1.5px}
+.lfc-bot{width:24px;height:33px}
+}
+@media(prefers-reduced-motion:reduce){.lfc *,.lfc-bot{transition:none!important}}
 </style></head>
 <body>
 
@@ -465,7 +554,7 @@ html:not([data-theme="dark"])::before{opacity:.16;filter:brightness(.75)}
     <div class="panel" id="heropanel">
       <canvas id="dust" aria-hidden="true"></canvas>
       <div class="hero-in">
-        <div class="status"><span class="dot"></span><span>Welcome in, don’t mind the wires</span></div>
+        <div class="status"><span>Welcome in, don’t mind the wires</span></div>
         <h1 id="name"><span class="nw">Mahathir</span>
           <span class="g nw">Neloy</span>
         </h1>
@@ -478,25 +567,65 @@ html:not([data-theme="dark"])::before{opacity:.16;filter:brightness(.75)}
 <!-- ABOUT -->
 <section id="about">
   <div class="wrap">
-    <div class="reveal" style="max-width:48rem;margin-bottom:3rem">
+    <div class="reveal" style="max-width:48rem;margin-bottom:1.5rem">
 <h2>Hardware, Code, and People</h2>
     </div>
-    <div class="grid3">
-      <div class="card about tilt reveal d1">
-        <div class="ico"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/></svg></div>
-        <h3>Robotics & Embedded</h3>
-        <p>I’m an EEE student at North South University. I like building things that move, and so far that’s meant robots on the Raspberry Pi Pico, ESP8266, with motors, sensors, and a lot of debugging.</p>
+    <div class="lfc" id="lfc">
+      <svg class="lfc-svg" id="lfc-svg" aria-hidden="true" focusable="false"></svg>
+      <div class="lfc-bot" id="lfc-bot" aria-hidden="true">
+        <svg viewBox="0 0 44 60" focusable="false">
+          <rect class="rb-wheel" x="1" y="24" width="7" height="19" rx="2"/>
+          <rect class="rb-wheel" x="36" y="24" width="7" height="19" rx="2"/>
+          <rect class="rb-body" x="7" y="7" width="30" height="45" rx="8"/>
+          <rect class="rb-bar" x="10" y="1.5" width="24" height="7" rx="2.5"/>
+          <circle class="rb-led" cx="14.5" cy="5" r="1.4"/><circle class="rb-led" cx="18.25" cy="5" r="1.4"/><circle class="rb-led" cx="22" cy="5" r="1.4"/><circle class="rb-led" cx="25.75" cy="5" r="1.4"/><circle class="rb-led" cx="29.5" cy="5" r="1.4"/>
+          <path class="rb-trace" d="M22 8.5V22M15.5 28.5H11M28.5 28.5H33M22 35V45"/>
+          <rect class="rb-chip" x="15.5" y="22" width="13" height="13" rx="2"/>
+          <circle class="rb-led" cx="22" cy="47" r="1.6"/>
+          <circle class="rb-wheel" cx="22" cy="55.5" r="2.4"/>
+        </svg>
       </div>
-      <div class="card about tilt reveal d2">
-        <div class="ico"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg></div>
-        <h3>Simulation & Firmware</h3>
-        <p>I simulate circuits in MATLAB and Multisim and draw schematics in EasyEDA. For firmware, I write MicroPython in Thonny for the Raspberry Pi Pico and use the Arduino IDE to program the ESP8266.</p>
-      </div>
-      <div class="card about tilt reveal d3">
-        <div class="ico"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg></div>
-        <h3>Leadership</h3>
-        <p>I joined IEEE NSU Student Branch as a member in October 2025 and I’m now a core volunteer in logistics and operations. I do the same role in WIE and PES, and I’m on the PR and membership development team for IAS. I also founded and lead NoobLab, a robotics competition team aiming to be the top LFR team in Bangladesh.</p>
-      </div>
+      <ol class="lfc-list">
+        <li class="lfc-cp">
+          <span class="lfc-node" aria-hidden="true"></span>
+          <article class="card lfc-card">
+            <div class="lfc-head">
+              <figure class="lfc-photo" data-src="photos/hardware">
+                <div class="lfc-ph" role="img" aria-label="Photo placeholder for Hardware. Add the file photos/hardware.jpg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 011 1v9a1 1 0 01-1 1H4a1 1 0 01-1-1V9a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg><span>photos/hardware.jpg</span></div>
+                <img alt="Photo for the Hardware checkpoint: my robotics and electronics work" width="640" height="480" decoding="async">
+              </figure>
+              <h3>Hardware</h3>
+            </div>
+            <p>I’m an EEE student at North South University. I like building things that move: robots on the Raspberry Pi Pico and ESP8266, with motors, sensors, and a lot of debugging.</p>
+          </article>
+        </li>
+        <li class="lfc-cp">
+          <span class="lfc-node" aria-hidden="true"></span>
+          <article class="card lfc-card">
+            <div class="lfc-head">
+              <figure class="lfc-photo" data-src="photos/code">
+                <div class="lfc-ph" role="img" aria-label="Photo placeholder for Code. Add the file photos/code.jpg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 011 1v9a1 1 0 01-1 1H4a1 1 0 01-1-1V9a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg><span>photos/code.jpg</span></div>
+                <img alt="Photo for the Code checkpoint: my simulation and firmware work" width="640" height="480" decoding="async">
+              </figure>
+              <h3>Code</h3>
+            </div>
+            <p>I simulate circuits in MATLAB and Multisim and draw schematics in EasyEDA. I write MicroPython in Thonny for the Pico and use the Arduino IDE for the ESP8266.</p>
+          </article>
+        </li>
+        <li class="lfc-cp">
+          <span class="lfc-node" aria-hidden="true"></span>
+          <article class="card lfc-card">
+            <div class="lfc-head">
+              <figure class="lfc-photo" data-src="photos/people">
+                <div class="lfc-ph" role="img" aria-label="Photo placeholder for People. Add the file photos/people.jpg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 011 1v9a1 1 0 01-1 1H4a1 1 0 01-1-1V9a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg><span>photos/people.jpg</span></div>
+                <img alt="Photo for the People checkpoint: my IEEE and NoobLab work" width="640" height="480" decoding="async">
+              </figure>
+              <h3>People</h3>
+            </div>
+            <p>I’m a core volunteer in logistics and operations for IEEE NSU Student Branch, WIE and PES, and on the PR and membership development team for IAS. I founded and lead NoobLab, a robotics team aiming to be the top LFR team in Bangladesh.</p>
+          </article>
+        </li>
+      </ol>
     </div>
   </div>
 </section>
@@ -532,7 +661,7 @@ html:not([data-theme="dark"])::before{opacity:.16;filter:brightness(.75)}
 
             </div>
             <div class="pbody"><div>
-              <div class="prow"><b>4WD Pico Robot Chassis</b><span>RP2040 Build</span></div>
+              <div class="prow"><b>4WD Pico Robot Chassis</b></div>
               <p>Breadboarded motor driver, Bluetooth HC-05, ultrasonic sensor & power rail.</p></div>
               </div>
           </div>
@@ -544,7 +673,7 @@ html:not([data-theme="dark"])::before{opacity:.16;filter:brightness(.75)}
 
             </div>
             <div class="pbody"><div>
-              <div class="prow"><b>Fritzing Architecture</b><span>Wiring Design</span></div>
+              <div class="prow"><b>Fritzing Architecture</b></div>
               <p>Detailed GPIO connections, voltage dividing for echo, and dual H-Bridge control.</p></div>
               </div>
           </div>
@@ -556,7 +685,7 @@ html:not([data-theme="dark"])::before{opacity:.16;filter:brightness(.75)}
 
             </div>
             <div class="pbody"><div>
-              <div class="prow"><b>IEEE NSU RAS Workshop</b><span>Team Lab Session</span></div>
+              <div class="prow"><b>IEEE NSU RAS Workshop</b></div>
               <p>Hardware-in-the-loop troubleshooting, signal probing, and firmware deployment.</p></div>
               </div>
           </div>
@@ -574,11 +703,11 @@ html:not([data-theme="dark"])::before{opacity:.16;filter:brightness(.75)}
       <span class="mono blue" style="font-size:.75rem">OCT 2025 &mdash; PRESENT</span>
     </div>
 
-    <h3 class="grp reveal" style="margin-top:0">IEEE NSU Student Branch</h3>
+    
     <div class="exp">
       <!-- Student Branch main body -->
-      <div class="card xc reveal d1">
-        <div class="xl"><div class="ico">SB</div><div>
+      <div class="card xc xc-sb reveal d1">
+        <div class="xl"><span class="lg lg-sb"><img src="logos/ieee-nsu-sb.png" alt="IEEE NSU Student Branch logo" width="144" height="144" loading="lazy" decoding="async"></span><div>
           <h3>IEEE NSU Student Branch</h3>
           <p class="org">Core Leadership Pathway &bull; <span data-from="2025-10" data-to="now">1 yr 2 mos</span></p>
           <div class="tl">
@@ -588,44 +717,41 @@ html:not([data-theme="dark"])::before{opacity:.16;filter:brightness(.75)}
           </div>
         </div></div>
       </div>
-      <!-- IAS -->
-      <div class="card xc reveal d1">
-        <div class="xl"><div class="ico">IAS</div><div>
+      <div class="chap">
+        <!-- IAS -->
+        <div class="card xc ch ch-ias reveal d1">
+          <span class="lg"><img src="logos/ieee-ias.png" alt="IEEE Industry Applications Society logo" width="261" height="160" loading="lazy" decoding="async"></span>
           <h3>Core Volunteer &mdash; PR and Membership Development Team</h3>
           <p class="org">IEEE NSU Industry Applications Society Student Branch Chapter</p>
           <p class="when">Aug 2026 &mdash; Present &bull; <span data-from="2026-08" data-to="now">4 mos</span></p>
-          <p class="desc">Spearheading chapter outreach, public relations, and membership drives. Managing attendee communications and coordinating cross-departmental operations to recruit and mentor budding electrical engineering students.</p>
-        </div></div>
-      </div>
-      <!-- WIE -->
-      <div class="card xc reveal d2">
-        <div class="xl"><div class="ico">WIE</div><div>
+        </div>
+        <!-- WIE -->
+        <div class="card xc ch ch-wie reveal d2">
+          <span class="lg"><img src="logos/ieee-wie.png" alt="IEEE Women in Engineering logo" width="205" height="160" loading="lazy" decoding="async"></span>
           <h3>IEEE NSU Student Branch, WIE Affinity Group</h3>
           <p class="org">Logistics and Operations Pathway &bull; <span data-from="2026-04" data-to="now">8 mos</span></p>
           <div class="tl">
-            <div><b>Core Volunteer &mdash; Logistics and Operations</b><p class="when">Jul 2026 &mdash; Present &bull; <span data-from="2026-07" data-to="now">5 mos</span></p><p>Leading floor logistics, resource allocation, venue setup, and vendor coordination for major chapter events.</p></div>
-            <div><b class="s">Team Volunteer &mdash; Logistics and Operations</b><p class="when">Apr 2026 &mdash; Jul 2026 &bull; <span data-from="2026-04" data-to="2026-07">4 mos</span></p><p>Managed equipment, schedule adherence, and guest reception during chapter workshops.</p></div>
+            <div><b>Core Volunteer &mdash; Logistics and Operations</b><p class="when">Jul 2026 &mdash; Present &bull; <span data-from="2026-07" data-to="now">5 mos</span></p></div>
+            <div><b class="s">Team Volunteer &mdash; Logistics and Operations</b><p class="when">Apr 2026 &mdash; Jul 2026 &bull; <span data-from="2026-04" data-to="2026-07">4 mos</span></p></div>
           </div>
-        </div></div>
-      </div>
-      <!-- PES -->
-      <div class="card xc reveal d3">
-        <div class="xl"><div class="ico">PES</div><div>
+        </div>
+        <!-- PES -->
+        <div class="card xc ch ch-pes reveal d3">
+          <span class="lg"><img src="logos/ieee-pes.png" alt="IEEE Power &amp; Energy Society logo" width="232" height="160" loading="lazy" decoding="async"></span>
           <h3>Core Volunteer &mdash; Logistics and Operations</h3>
           <p class="org">IEEE NSU PES Student Branch Chapter (Power &amp; Energy Society)</p>
           <p class="when">Jul 2026 &mdash; Present &bull; <span data-from="2026-07" data-to="now">5 mos</span></p>
-         
-        </div></div>
+        </div>
       </div>
     </div>
 
-    <h3 class="grp reveal">Robotics Competition Team</h3>
-    <div class="exp">
+    
+    <div class="exp" style="margin-top:1.25rem">
       <!-- NoobLab -->
-      <div class="card xc nl reveal d1">
-        <div class="xl" style="flex:1 1 24rem"><div class="ico">NL</div><div>
+      <div class="card xc nl xc-nl reveal d1">
+        <div class="xl" style="flex:1 1 24rem"><span class="lg lg-nl"><img src="logos/nooblab.png" alt="NoobLab logo" width="607" height="365" loading="lazy" decoding="async"></span><div>
           <h3> Founding Member &mdash; NoobLab</h3>
-          <p class="org">Robotics Competition Team &bull; 3 Members</p>
+          <p class="org">Robotics Competition Team<br>3 Members</p>
           <p class="desc">NoobLab is a robotics competition team I started with my 2 friends. We take part in various university-level competitions, and right now we compete in one segment: LFR (Line Following Robot). Our aim is to become the top LFR team in Bangladesh.</p>
 
         </div></div>
@@ -1336,5 +1462,171 @@ b.addEventListener('click',function(){var t=d.getAttribute('data-theme')==='dark
 paint(saved());
 })();</script>
 <script src="cursor.js?v=150623"></script>
+<script id="lfc-js">
+/* lfc: the robot follows your scroll along the track. Scrolling is never locked or changed. */
+(function(){
+  var root=document.getElementById('lfc');
+  if(!root)return;
+  var svg=document.getElementById('lfc-svg'),bot=document.getElementById('lfc-bot');
+  var cps=[].slice.call(root.querySelectorAll('.lfc-cp'));
+  var nodes=cps.map(function(c){return c.querySelector('.lfc-node')});
+  var rm=matchMedia('(prefers-reduced-motion: reduce)'),mob=matchMedia('(max-width: 767px)');
+  var NS='http://www.w3.org/2000/svg';
+  var S={ok:false,vert:false,total:0,lens:[],vs:[],cp:[],cur:0,tgt:0,head:90,dir:1,lastY:window.scrollY||0,raf:0,snap:true,base:null,lit:null,halo:null};
+
+  function listen(mq,fn){if(mq.addEventListener)mq.addEventListener('change',fn);else if(mq.addListener)mq.addListener(fn)}
+  function mk(cls){var p=document.createElementNS(NS,'path');p.setAttribute('class',cls);svg.appendChild(p);return p}
+  function pad(x,y){var c=document.createElementNS(NS,'circle');c.setAttribute('class','lfc-pad');c.setAttribute('cx',x);c.setAttribute('cy',y);c.setAttribute('r',6);svg.appendChild(c)}
+
+  /* photos: use photos/<name>.jpg, .png or .webp if it exists, otherwise keep the placeholder */
+  function photos(){
+    [].forEach.call(root.querySelectorAll('.lfc-photo'),function(f){
+      var base=f.getAttribute('data-src'),img=f.querySelector('img'),ex=['.jpg','.png','.webp'],i=0;
+      function next(){
+        if(i>=ex.length)return;
+        var t=new Image();
+        t.onload=function(){img.src=t.src;f.classList.add('has')};
+        t.onerror=function(){i++;next()};
+        t.src=base+ex[i];
+      }
+      next();
+    });
+  }
+
+  function pathD(pts,r){
+    var d='M'+pts[0].x.toFixed(2)+' '+pts[0].y.toFixed(2);
+    for(var i=1;i<pts.length-1;i++){
+      var p0=pts[i-1],p1=pts[i],p2=pts[i+1];
+      var l1=Math.hypot(p1.x-p0.x,p1.y-p0.y),l2=Math.hypot(p2.x-p1.x,p2.y-p1.y);
+      var q=Math.min(r,l1/2,l2/2);
+      var ax=p1.x+(p0.x-p1.x)/l1*q,ay=p1.y+(p0.y-p1.y)/l1*q;
+      var bx=p1.x+(p2.x-p1.x)/l2*q,by=p1.y+(p2.y-p1.y)/l2*q;
+      d+='L'+ax.toFixed(2)+' '+ay.toFixed(2)+'Q'+p1.x.toFixed(2)+' '+p1.y.toFixed(2)+' '+bx.toFixed(2)+' '+by.toFixed(2);
+    }
+    var e=pts[pts.length-1];
+    return d+'L'+e.x.toFixed(2)+' '+e.y.toFixed(2);
+  }
+
+  /* length along the track at a given x (desktop) or y (phone) */
+  function lenAt(v){
+    var vs=S.vs,ls=S.lens,n=vs.length;
+    if(v<=vs[0])return 0;
+    if(v>=vs[n-1])return S.total;
+    var lo=0,hi=n-1;
+    while(hi-lo>1){var m=(lo+hi)>>1;if(vs[m]<=v)lo=m;else hi=m}
+    var t=(v-vs[lo])/((vs[hi]-vs[lo])||1);
+    return ls[lo]+(ls[hi]-ls[lo])*t;
+  }
+
+  function build(){
+    var rr=root.getBoundingClientRect(),W=Math.round(rr.width),H=Math.round(rr.height);
+    if(!W||!H)return false;
+    var vert=mob.matches;S.vert=vert;
+    var P=nodes.map(function(n){var r=n.getBoundingClientRect();return{x:r.left+r.width/2-rr.left,y:r.top+r.height/2-rr.top}});
+    var first=P[0],last=P[P.length-1];
+    var seq=vert?[{x:first.x,y:0}].concat(P,[{x:last.x,y:H}]):[{x:0,y:first.y}].concat(P,[{x:W,y:last.y}]);
+    var pts=[seq[0]];
+    for(var i=0;i<seq.length-1;i++){
+      var a=seq[i],b=seq[i+1];
+      if(!vert){
+        var dx=b.x-a.x;
+        if(dx>240){
+          var d=9,s=(i%2)?-1:1;
+          pts.push({x:a.x+dx*.3,y:a.y},{x:a.x+dx*.3+d,y:a.y+s*d},{x:b.x-dx*.3-d,y:a.y+s*d},{x:b.x-dx*.3,y:a.y});
+        }
+      }
+      pts.push(b);
+    }
+    var clean=[pts[0]];
+    for(var k=1;k<pts.length;k++){var q=clean[clean.length-1];if(Math.abs(pts[k].x-q.x)+Math.abs(pts[k].y-q.y)>.5)clean.push(pts[k])}
+    svg.setAttribute('width',W);svg.setAttribute('height',H);svg.setAttribute('viewBox','0 0 '+W+' '+H);
+    svg.textContent='';
+    var dd=pathD(clean,12);
+    var halo=mk('lfc-halo'),base=mk('lfc-base'),lit=mk('lfc-lit');
+    [halo,base,lit].forEach(function(p){p.setAttribute('d',dd)});
+    pad(seq[0].x+(vert?0:6),seq[0].y+(vert?6:0));
+    pad(seq[seq.length-1].x-(vert?0:6),seq[seq.length-1].y-(vert?6:0));
+    S.base=base;S.lit=lit;S.halo=halo;
+    S.total=base.getTotalLength();
+    S.lens=[];S.vs=[];
+    var key=vert?'y':'x';
+    for(var l=0;l<S.total;l+=2){S.lens.push(l);S.vs.push(base.getPointAtLength(l)[key])}
+    S.lens.push(S.total);S.vs.push(base.getPointAtLength(S.total)[key]);
+    S.cp=P.map(function(p){return lenAt(vert?p.y:p.x)});
+    var da=S.total+' '+S.total;
+    lit.style.strokeDasharray=da;halo.style.strokeDasharray=da;
+    return true;
+  }
+
+  function request(){if(!S.raf)S.raf=requestAnimationFrame(frame)}
+
+  function frame(){
+    S.raf=0;
+    if(!S.ok)return;
+    var rr=root.getBoundingClientRect(),stat=root.classList.contains('lfc-static');
+    var vh=innerHeight;
+    /* progress: 0 when the block's top is at 80% of the screen, 1 when its bottom is at 65% */
+    var p=(vh*.8-rr.top)/(vh*.15+rr.height);
+    p=p<0?0:p>1?1:p;
+    S.tgt=stat?S.total:p*S.total;
+    var instant=S.snap||stat;
+    if(instant)S.cur=S.tgt;
+    else{var df=S.tgt-S.cur;S.cur=Math.abs(df)<.5?S.tgt:S.cur+df*.2}
+    var L=S.cur,b=S.base;
+    var pa=b.getPointAtLength(Math.max(0,L-6)),pb=b.getPointAtLength(Math.min(S.total,L+6)),pt=b.getPointAtLength(L);
+    var want=Math.atan2(pb.x-pa.x,-(pb.y-pa.y))*180/Math.PI+(S.dir<0?180:0);
+    var hd=((want-S.head+540)%360)-180;
+    if(instant){S.head=want;hd=0}
+    else{S.head+=Math.abs(hd)<.5?hd:hd*.2;hd=((want-S.head+540)%360)-180}
+    bot.style.transform='translate('+pt.x.toFixed(1)+'px,'+pt.y.toFixed(1)+'px) translate(-50%,-50%) rotate('+S.head.toFixed(1)+'deg)';
+    var off=S.total-L;
+    S.lit.style.strokeDashoffset=off;S.halo.style.strokeDashoffset=off;
+    cps.forEach(function(c,i){
+      var on=stat||S.cp[i]<=L+4;
+      if(on!==c.classList.contains('on'))c.classList.toggle('on',on);
+    });
+    S.snap=false;
+    if(!stat&&(Math.abs(S.tgt-S.cur)>.5||Math.abs(hd)>.5))request();
+  }
+
+  function rebuild(){
+    if(!S.ok)return;
+    try{if(build()){S.snap=true;request()}}catch(e){fallback()}
+  }
+
+  /* if anything fails: no movement, all three checkpoints shown */
+  function fallback(){
+    S.ok=false;
+    root.classList.remove('lfc-js');
+    root.classList.add('lfc-static');
+    svg.textContent='';
+    cps.forEach(function(c){c.classList.add('on')});
+  }
+
+  function init(){
+    try{
+      photos();
+      root.classList.add('lfc-js');
+      root.classList.toggle('lfc-static',rm.matches);
+      if(!build())throw new Error('no size');
+      S.ok=true;
+      request();
+      addEventListener('scroll',function(){
+        var y=window.scrollY||0,dl=y-S.lastY;
+        if(Math.abs(dl)>1){S.dir=dl>0?1:-1;S.lastY=y}
+        request();
+      },{passive:true});
+      var t=0;
+      var later=function(){if(t)return;t=requestAnimationFrame(function(){t=0;rebuild()})};
+      if(window.ResizeObserver)new ResizeObserver(later).observe(root);
+      addEventListener('resize',later);
+      addEventListener('load',later);
+      listen(mob,later);
+      listen(rm,function(){root.classList.toggle('lfc-static',rm.matches);S.snap=true;request()});
+    }catch(e){fallback()}
+  }
+  init();
+})();
+</script>
 </body>
 </html>
