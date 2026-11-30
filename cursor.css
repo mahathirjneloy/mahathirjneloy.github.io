@@ -19,4 +19,3 @@ html[data-theme="light"] #cur{--cf:#ffffff;--cs:#047857;--cg:rgba(4,120,87,.4)}
 #cur.hot .ring{opacity:.9;animation:nsucurspin 3s linear infinite}
 #cur.down svg{transform:scale(.86)}
 @keyframes nsucurspin{to{transform:rotate(360deg)}}
-@media(prefers-reduced-motion:reduce){#cur.hot .ring{animation:none}#cur svg{transition:none}}

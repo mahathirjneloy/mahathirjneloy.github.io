@@ -72,7 +72,6 @@ h3.th{font:600 .95rem 'Outfit',system-ui,sans-serif;color:var(--mut);margin-top:
 .related a:hover{border-color:var(--g)}
 footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--edge);font-size:.85rem;color:var(--mut);text-align:center}
 @media(max-width:600px){.doors,.facts{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 /* nsu-light-theme */
 /* ---- theme button (both modes) ---- */

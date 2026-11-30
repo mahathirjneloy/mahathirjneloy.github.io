@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; object-src 'none'; base-uri 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bluetooth RC Car with Autonomous Obstacle Avoidance | Mahathir Neloy</title>
+<meta name="description" content="Built as part of a 3-member engineering team during the IEEE NSU RAS &quot;RC Car with Raspberry Pi Pico&quot; workshop series. The project integrates dual DC gear-motor pairs, real-time wireless Bluetooth serial telemetry, and autonomous sonar-guided collision avoidance.">
+<link rel="canonical" href="https://mahathirjneloy.github.io/project-rc-car.html">
+<script>try{if(localStorage.getItem('nsu-theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%23000'/><rect x='1' y='1' width='30' height='30' rx='8' fill='none' stroke='%2310b981' stroke-width='2'/><circle cx='25' cy='7' r='2' fill='%2334d399'/><text x='15' y='21' font-family='system-ui,sans-serif' font-weight='700' font-size='13' fill='%23b7f5d6' text-anchor='middle'>MN</text></svg>">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=Montserrat:wght@700;800&display=swap">
+<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="cursor.css?v=150623">
+<style>
+*{box-sizing:border-box;margin:0}
+:root{--lc:#15a05a;--lt:#0f7a43;--txt:#26332f;--head:#0c1814;--mut:#566860;--box:#fff;--bg:#f3f7f5}
+html[data-theme="dark"]{--lt:#4ade80;--txt:#c5cad6;--head:#fff;--mut:#8d95a8;--box:#050c09;--bg:#000;color-scheme:dark}
+body.calc{--lc:#7b3fa0;--lt:#6f2c91}
+html[data-theme="dark"] body.calc{--lt:#c58bea}
+body{background:var(--bg);color:var(--txt);font:400 1.05rem/1.65 'Outfit',system-ui,sans-serif;padding:1rem 1rem 4rem;-webkit-font-smoothing:antialiased}
+.wrap{max-width:64rem;margin:0 auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.back,#themebtn,.open{border:2px solid var(--lc);color:var(--lt);background:transparent;font:600 .95rem 'Outfit',system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.back{padding:.5rem 1rem}
+#themebtn{display:inline-flex;align-items:center;justify-content:center;width:2.75rem;height:2.75rem}
+#themebtn svg{width:1.15rem;height:1.15rem}
+.back:hover,#themebtn:hover,.back:focus-visible,#themebtn:focus-visible,.open:hover,.open:focus-visible{background:var(--lc);color:#fff;outline:none}
+header{padding:2.25rem 0 1.5rem}
+h1,h2,h3{font-family:'Montserrat','Outfit',system-ui,sans-serif;color:var(--head);line-height:1.25}
+h1{font-size:clamp(1.7rem,5vw,2.7rem);letter-spacing:-.02em}
+h2{font-size:1.35rem;margin:2.25rem 0 1rem}
+h3{font-size:1.08rem;color:var(--lt);margin-bottom:.35rem}
+body header p.lead.lead{margin-top:1rem;max-width:48rem;font-family:'Outfit',system-ui,sans-serif;font-style:normal}
+.lead strong{color:var(--lt);font-weight:600}
+.open{display:inline-block;margin-top:1.25rem;padding:.7rem 1.5rem;background:var(--lc);color:#fff}
+.open:hover,.open:focus-visible{background:transparent;color:var(--lt)}
+.grid{display:grid;gap:1rem;grid-template-columns:minmax(0,1fr)}
+@media(min-width:720px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.box,figure{--cut:1.3rem;position:relative;background:var(--box);border:2px solid var(--lc);border-top-width:5px;clip-path:polygon(0 0,calc(100% - var(--cut)) 0,100% var(--cut),100% 100%,0 100%)}
+.box::after,figure::after{content:"";position:absolute;top:-5px;right:-2px;width:var(--cut);height:var(--cut);pointer-events:none;background:linear-gradient(to top right,transparent calc(50% - .5px),var(--lc) calc(50% - .5px),var(--lc) calc(50% + 3px),transparent calc(50% + 3px))}
+.box{padding:1.1rem 1.25rem}
+.box code{color:var(--lt)}
+figure{margin:0 0 1.5rem}
+figure a{display:block}
+figure img{display:block;width:100%;height:auto}
+figure.light img{background:#fff}
+figcaption{padding:.85rem 1.25rem 1rem;border-top:2px solid var(--lc)}
+figcaption span{display:block;font-size:.95rem}
+table{width:100%;border-collapse:collapse;font-size:.98rem}
+th,td{text-align:left;padding:.35rem .25rem;border-bottom:1px solid color-mix(in srgb,var(--lc) 25%,transparent)}
+</style>
+<style id="vt-fade">@view-transition{navigation:auto}::view-transition{background:#000}html[data-theme="light"]::view-transition{background:#f3f7f5}::view-transition-old(root){animation:vtout .09s cubic-bezier(.4,0,1,1) both;mix-blend-mode:normal}::view-transition-new(root){animation:vtin .22s cubic-bezier(.2,.8,.2,1) .07s both;mix-blend-mode:normal}@keyframes vtout{to{opacity:0}}@keyframes vtin{from{opacity:0;transform:translateY(8px)}}@supports not selector(::view-transition){body{animation:vtin .3s ease both}}</style>
+</head>
+<body class="">
+<div class="wrap">
+<div class="top"><a class="back" href="index.html#projects">&larr; Portfolio</a><button type="button" id="themebtn" aria-label="Switch theme" title="Switch theme"></button></div>
+<header><h1>Bluetooth RC Car with Autonomous Obstacle Avoidance</h1><p class="lead">Built as part of a 3-member engineering team during the <strong style="color:var(--b1);font-weight:500">IEEE NSU RAS "RC Car with Raspberry Pi Pico"</strong> workshop series. The project integrates dual DC gear-motor pairs, real-time wireless Bluetooth serial telemetry, and autonomous sonar-guided collision avoidance.</p></header>
+<main>
+<h2>How it works</h2><div class="grid"><div class="box"><h3>4-Wheel Chassis Powertrain</h3><p>Two DC gear-motor pairs driven through an L298N dual H-bridge module, controlled via RP2040 PWM logic running MicroPython.</p></div><div class="box"><h3>Wireless Telemetry</h3><p>Implemented manual RC control over Bluetooth via HC-05 module receiving UART bytes (<code>F/B/L/R/S</code>) from the Serial Bluetooth Terminal app.</p></div><div class="box"><h3>Dual-Mode State Machine</h3><p>Extended firmware into a dual-mode system switchable on the fly over Bluetooth: RC mode for manual driving and Autonomous mode for collision avoidance.</p></div><div class="box"><h3>Sensor Fusion Avoidance</h3><p>HC-SR04 ultrasonic echo timing with voltage-divided safe 3.3V logic plus side IR sensors &mdash; stops, maneuvers away, and resumes forward path safely.</p></div></div>
+<h2>Visual Hardware Documentation</h2><figure><a href="image_301fca.png"><img src="image_301fca.png" alt="4WD Pico Robot Chassis" loading="lazy" decoding="async"></a><figcaption><h3>4WD Pico Robot Chassis</h3><span>Top-down view of the assembled 4WD chassis featuring dual yellow gear motor pairs, breadboarded Raspberry Pi Pico, L298N H-Bridge driver, HC-05 Bluetooth module, and battery pack.</span></figcaption></figure><figure class="light"><a href="image_301fcf.png"><img src="image_301fcf.png" alt="Fritzing Architecture" loading="lazy" decoding="async"></a><figcaption><h3>Fritzing Architecture</h3><span>Complete wiring schematic illustrating Raspberry Pi Pico GPIO connections to L298N driver, HC-05 Bluetooth UART transceiver, HC-SR04 ultrasonic logic with resistor divider, and battery bus.</span></figcaption></figure><figure><a href="image_301fe9.png"><img src="image_301fe9.png" alt="IEEE NSU RAS Workshop" loading="lazy" decoding="async"></a><figcaption><h3>IEEE NSU RAS Workshop</h3><span>Mahathir Neloy and teammates during hands-on breadboard assembly, logic probing, and MicroPython firmware flashing at the IEEE NSU RAS workshop.</span></figcaption></figure>
+</main>
+</div>
+<script>(function(){var d=document.documentElement,b=document.getElementById('themebtn');
+var moon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg>',
+sun='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/></svg>';
+function saved(){try{return localStorage.getItem('nsu-theme')==='dark'?'dark':'light'}catch(e){return'light'}}
+function show(t){d.setAttribute('data-theme',t);b.innerHTML=t==='dark'?sun:moon}
+show(saved());
+b.addEventListener('click',function(){var t=d.getAttribute('data-theme')==='dark'?'light':'dark';try{localStorage.setItem('nsu-theme',t)}catch(e){}show(t)});
+addEventListener('pageshow',function(){show(saved())});
+document.addEventListener('prerenderingchange',function(){show(saved())});
+})();</script>
+<script src="cursor.js?v=150623"></script>
+<script id="fast-nav">(function(){
+var D=document,L=location;
+/* a page prepared in advance may hold an older theme: match the saved one when it is shown */
+if(D.prerendering&&D.querySelector('script[src^="infos.js"]'))D.addEventListener('prerenderingchange',function(){var t='light';try{if(localStorage.getItem('nsu-theme')==='dark')t='dark'}catch(e){}var b=D.getElementById('themebtn');if(b&&D.documentElement.getAttribute('data-theme')!==t)b.click()},{once:true});
+if(!window.fetch||!window.URL||!/^https?:$/.test(L.protocol))return;
+var N=navigator.connection||{},slow=N.saveData||/2g/.test(N.effectiveType||''),got={};
+function norm(p){return p.replace(/\/index\.html$/,'/')}
+function page(a){if(a.hasAttribute('download'))return'';var u;try{u=new URL(a.href,L.href)}catch(e){return''}if(u.origin!==L.origin||!/(\.html|\/)$/.test(u.pathname)||norm(u.pathname)===norm(L.pathname))return'';u.hash='';return u.href}
+function get(u){return fetch(u,{credentials:'same-origin',priority:'low'}).then(function(r){if(!r.ok)throw 0;return r.text()})}
+/* download a page and its style and script files into the browser cache */
+function warm(u){var t=Date.now();if(!u||got[u]>t-300000)return;got[u]=t;get(u).then(function(h){var re=/(?:rel="stylesheet" href|script src)="([^":]+)"/g,m,a;while((m=re.exec(h))){a=new URL(m[1],u).href;if(!got[a]){got[a]=t;get(a).catch(function(){})}}}).catch(function(){delete got[u]})}
+function hint(e){var a=e.target.closest&&e.target.closest('a[href]');if(a)warm(page(a))}
+['pointerover','touchstart','focusin'].forEach(function(n){D.addEventListener(n,hint,{passive:true,capture:true})});
+function all(){if(slow||D.hidden)return;[].forEach.call(D.querySelectorAll('a[href]'),function(a){warm(page(a))})}
+function later(){setTimeout(function(){if(window.requestIdleCallback)requestIdleCallback(all,{timeout:2000});else all()},800)}
+function start(){if(D.readyState==='complete')later();else addEventListener('load',later,{once:true})}
+if(D.prerendering)D.addEventListener('prerenderingchange',start,{once:true});else start();
+})();</script>
+</body>
+</html>

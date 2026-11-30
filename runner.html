@@ -107,7 +107,6 @@ input.nm::placeholder{color:#5d6579}
 #lbl li.me{border-color:var(--acc);background:hsl(var(--h) 70% 45% / .12)}
 .lbe{font:.75rem var(--mono);color:var(--mut);margin-top:.6rem}.lbe:empty{display:none}
 @media (orientation:landscape) and (max-height:520px){.lb{display:none}}
-@media (prefers-reduced-motion:reduce){.live{animation:none}}
 
 /* ===== Polish v2 ===== */
 .ov.show{animation:ovin .35s ease both}
@@ -271,7 +270,6 @@ body{padding-left:max(.4rem,env(safe-area-inset-left));padding-right:max(.4rem,e
 @keyframes mj-smoke{0%{opacity:0;transform:translateY(0) scale(.5)}30%{opacity:.85}100%{opacity:0;transform:translateY(-22px) scale(1.3)}}
 @keyframes mj-float{0%{opacity:0;transform:translateY(10px) scale(.5) rotate(0)}30%{opacity:1}100%{opacity:0;transform:translateY(-34px) scale(1.2) rotate(90deg)}}
 @media(max-width:600px),(max-height:640px){.ov.show.end .ovi>.mj-mascot,.ov.show.end .ovk{display:none}.ov.show.end .stats div:first-child b{font-size:2.2rem}.ov.show.end .shopb{margin-top:.5rem}}
-@media(prefers-reduced-motion:reduce){.ov.end *{animation:none!important}}
 </style>
 <style id="mj-endcard-v2">
 /* next up line gone */
@@ -348,8 +346,8 @@ try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().
  html body.mj-play #lb,html body.mj-play #lb.open{display:none!important}
 }
 </style>
-<style id="reduce-motion-fix">@media(prefers-reduced-motion:reduce){.ov,.ov *,.go,.sk,.shopb,#podium *,#podium *::after{animation:none!important}}</style><link rel="stylesheet" href="cursor.css?v=150623">
-<style id="vt-fade">@view-transition{navigation:auto}::view-transition{background:#000}html[data-theme="light"]::view-transition{background:#f3f7f5}::view-transition-old(root){animation:vtout .09s cubic-bezier(.4,0,1,1) both;mix-blend-mode:normal}::view-transition-new(root){animation:vtin .22s cubic-bezier(.2,.8,.2,1) .07s both;mix-blend-mode:normal}@keyframes vtout{to{opacity:0}}@keyframes vtin{from{opacity:0;transform:translateY(8px)}}@supports not selector(::view-transition){body{animation:vtin .3s ease both}}@media(prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}body{animation:none!important}}</style></head><body>
+<link rel="stylesheet" href="cursor.css?v=150623">
+<style id="vt-fade">@view-transition{navigation:auto}::view-transition{background:#000}html[data-theme="light"]::view-transition{background:#f3f7f5}::view-transition-old(root){animation:vtout .09s cubic-bezier(.4,0,1,1) both;mix-blend-mode:normal}::view-transition-new(root){animation:vtin .22s cubic-bezier(.2,.8,.2,1) .07s both;mix-blend-mode:normal}@keyframes vtout{to{opacity:0}}@keyframes vtin{from{opacity:0;transform:translateY(8px)}}@supports not selector(::view-transition){body{animation:vtin .3s ease both}}</style></head><body>
 <div class="wrap"><a class="back" href="moja.html">&larr; All games</a>
 <div class="card">
   <div class="hd">
