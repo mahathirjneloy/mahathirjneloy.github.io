@@ -349,7 +349,7 @@ try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().
 }
 </style>
 <style id="reduce-motion-fix">@media(prefers-reduced-motion:reduce){.ov,.ov *,.go,.sk,.shopb,#podium *,#podium *::after{animation:none!important}}</style><link rel="stylesheet" href="cursor.css?v=150623">
-</head><body>
+<style id="vt-fade">@view-transition{navigation:auto}::view-transition{background:#000}html[data-theme="light"]::view-transition{background:#f3f7f5}::view-transition-old(root){animation:vtout .09s cubic-bezier(.4,0,1,1) both;mix-blend-mode:normal}::view-transition-new(root){animation:vtin .22s cubic-bezier(.2,.8,.2,1) .07s both;mix-blend-mode:normal}@keyframes vtout{to{opacity:0}}@keyframes vtin{from{opacity:0;transform:translateY(8px)}}@supports not selector(::view-transition){body{animation:vtin .3s ease both}}@media(prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}body{animation:none!important}}</style></head><body>
 <div class="wrap"><a class="back" href="moja.html">&larr; All games</a>
 <div class="card">
   <div class="hd">
@@ -1192,4 +1192,21 @@ var pod=document.getElementById('podium');
 if(pod)pod.addEventListener('click',function(){if(mq.matches)lb.scrollIntoView({behavior:'smooth',block:'start'})});
 })();</script>
 <script src="cursor.js?v=150623"></script>
-</body></html>
+<script type="speculationrules">{"prefetch":[{"where":{"href_matches":["/","/index.html","/runner.html"]},"eagerness":"moderate"}],"prerender":[{"where":{"href_matches":["/infos.html","/nsu-grading.html","/nsu-code-of-conduct.html","/nsu.html","/moja.html"]},"eagerness":"moderate"}]}</script><script id="fast-nav">(function(){
+var D=document,L=location;
+/* a page prepared in advance may hold an older theme: match the saved one when it is shown */
+if(D.prerendering&&D.querySelector('script[src^="infos.js"]'))D.addEventListener('prerenderingchange',function(){var t='light';try{if(localStorage.getItem('nsu-theme')==='dark')t='dark'}catch(e){}var b=D.getElementById('themebtn');if(b&&D.documentElement.getAttribute('data-theme')!==t)b.click()},{once:true});
+if(!window.fetch||!window.URL||!/^https?:$/.test(L.protocol))return;
+var N=navigator.connection||{},slow=N.saveData||/2g/.test(N.effectiveType||''),got={};
+function norm(p){return p.replace(/\/index\.html$/,'/')}
+function page(a){if(a.hasAttribute('download'))return'';var u;try{u=new URL(a.href,L.href)}catch(e){return''}if(u.origin!==L.origin||!/(\.html|\/)$/.test(u.pathname)||norm(u.pathname)===norm(L.pathname))return'';u.hash='';return u.href}
+function get(u){return fetch(u,{credentials:'same-origin',priority:'low'}).then(function(r){if(!r.ok)throw 0;return r.text()})}
+/* download a page and its style and script files into the browser cache */
+function warm(u){var t=Date.now();if(!u||got[u]>t-300000)return;got[u]=t;get(u).then(function(h){var re=/(?:rel="stylesheet" href|script src)="([^":]+)"/g,m,a;while((m=re.exec(h))){a=new URL(m[1],u).href;if(!got[a]){got[a]=t;get(a).catch(function(){})}}}).catch(function(){delete got[u]})}
+function hint(e){var a=e.target.closest&&e.target.closest('a[href]');if(a)warm(page(a))}
+['pointerover','touchstart','focusin'].forEach(function(n){D.addEventListener(n,hint,{passive:true,capture:true})});
+function all(){if(slow||D.hidden)return;[].forEach.call(D.querySelectorAll('a[href]'),function(a){warm(page(a))})}
+function later(){setTimeout(function(){if(window.requestIdleCallback)requestIdleCallback(all,{timeout:2000});else all()},800)}
+function start(){if(D.readyState==='complete')later();else addEventListener('load',later,{once:true})}
+if(D.prerendering)D.addEventListener('prerenderingchange',start,{once:true});else start();
+})();</script></body></html>

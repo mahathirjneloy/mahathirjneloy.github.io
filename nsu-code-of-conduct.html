@@ -9,7 +9,7 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
 <link rel="stylesheet" href="theme.css"><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Noto+Serif:ital,wght@1,400&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Noto+Serif:ital,wght@1,400&display=swap"></noscript><link rel="stylesheet" href="infos.css?v=btn1"><style id="totop-css">#totop{position:fixed;right:max(1.25rem,env(safe-area-inset-right));bottom:max(1.25rem,env(safe-area-inset-bottom));z-index:50;width:2.9rem;height:2.9rem;display:flex;align-items:center;justify-content:center;padding:0;background:#060d0a;color:#b7f5d6;border:2px solid rgba(52,211,153,.6);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s}#totop.on{opacity:1;visibility:visible;transform:none}#totop:hover,#totop:focus-visible{background:#34d399;border-color:#34d399;color:#000;outline:none}#totop svg{width:1.2rem;height:1.2rem;display:block}</style><meta name="generator" content="infos-4"><script id="nsu-theme-early">try{document.documentElement.setAttribute('data-theme',localStorage.getItem('nsu-theme')==='dark'?'dark':'light')}catch(e){}</script>
 <link rel="stylesheet" href="cursor.css?v=150623">
-</head><body>
+<style id="vt-fade">@view-transition{navigation:auto}::view-transition{background:#000}html[data-theme="light"]::view-transition{background:#f3f7f5}::view-transition-old(root){animation:vtout .09s cubic-bezier(.4,0,1,1) both;mix-blend-mode:normal}::view-transition-new(root){animation:vtin .22s cubic-bezier(.2,.8,.2,1) .07s both;mix-blend-mode:normal}@keyframes vtout{to{opacity:0}}@keyframes vtin{from{opacity:0;transform:translateY(8px)}}@supports not selector(::view-transition){body{animation:vtin .3s ease both}}@media(prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}body{animation:none!important}}.topline{view-transition-name:topbar}</style></head><body>
 <div class="wrap">
 <div class="topline"><a class="back" href="index.html">&larr; Portfolio</a><nav class="pages" aria-label="Infos pages"><a href="infos.html">Infos</a><a href="nsu-grading.html">Grades</a><a href="nsu-code-of-conduct.html" aria-current="page">Conduct</a></nav></div>
 <header><h1>NSU Code of Conduct: rules, fines and penalties</h1><p>Search any offence to see the penalty.</p></header>
@@ -21,4 +21,21 @@
 <script src="infos.js?v=btn1"></script>
 <button id="totop" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button><script>(function(){var b=document.getElementById("totop");if(!b)return;var p=false;function u(){p=false;b.classList.toggle("on",(window.scrollY||document.documentElement.scrollTop)>500)}addEventListener("scroll",function(){if(!p){p=true;requestAnimationFrame(u)}},{passive:true});u();b.addEventListener("click",function(){var r=matchMedia("(prefers-reduced-motion:reduce)").matches;window.scrollTo({top:0,behavior:r?"auto":"smooth"});b.blur()})})();</script>
 <script src="cursor.js?v=150623"></script>
-</body></html>
+<script type="speculationrules">{"prefetch":[{"where":{"href_matches":["/","/index.html","/runner.html"]},"eagerness":"moderate"}],"prerender":[{"where":{"href_matches":["/infos.html","/nsu-grading.html","/nsu-code-of-conduct.html","/nsu.html","/moja.html"]},"eagerness":"moderate"}]}</script><script id="fast-nav">(function(){
+var D=document,L=location;
+/* a page prepared in advance may hold an older theme: match the saved one when it is shown */
+if(D.prerendering&&D.querySelector('script[src^="infos.js"]'))D.addEventListener('prerenderingchange',function(){var t='light';try{if(localStorage.getItem('nsu-theme')==='dark')t='dark'}catch(e){}var b=D.getElementById('themebtn');if(b&&D.documentElement.getAttribute('data-theme')!==t)b.click()},{once:true});
+if(!window.fetch||!window.URL||!/^https?:$/.test(L.protocol))return;
+var N=navigator.connection||{},slow=N.saveData||/2g/.test(N.effectiveType||''),got={};
+function norm(p){return p.replace(/\/index\.html$/,'/')}
+function page(a){if(a.hasAttribute('download'))return'';var u;try{u=new URL(a.href,L.href)}catch(e){return''}if(u.origin!==L.origin||!/(\.html|\/)$/.test(u.pathname)||norm(u.pathname)===norm(L.pathname))return'';u.hash='';return u.href}
+function get(u){return fetch(u,{credentials:'same-origin',priority:'low'}).then(function(r){if(!r.ok)throw 0;return r.text()})}
+/* download a page and its style and script files into the browser cache */
+function warm(u){var t=Date.now();if(!u||got[u]>t-300000)return;got[u]=t;get(u).then(function(h){var re=/(?:rel="stylesheet" href|script src)="([^":]+)"/g,m,a;while((m=re.exec(h))){a=new URL(m[1],u).href;if(!got[a]){got[a]=t;get(a).catch(function(){})}}}).catch(function(){delete got[u]})}
+function hint(e){var a=e.target.closest&&e.target.closest('a[href]');if(a)warm(page(a))}
+['pointerover','touchstart','focusin'].forEach(function(n){D.addEventListener(n,hint,{passive:true,capture:true})});
+function all(){if(slow||D.hidden)return;[].forEach.call(D.querySelectorAll('a[href]'),function(a){warm(page(a))})}
+function later(){setTimeout(function(){if(window.requestIdleCallback)requestIdleCallback(all,{timeout:2000});else all()},800)}
+function start(){if(D.readyState==='complete')later();else addEventListener('load',later,{once:true})}
+if(D.prerendering)D.addEventListener('prerenderingchange',start,{once:true});else start();
+})();</script></body></html>
