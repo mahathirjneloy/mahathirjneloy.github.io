@@ -55,7 +55,7 @@ h2{font-size:1.35rem;font-weight:500;color:#ffffff;line-height:1.25;margin-botto
 <script>
 const g=k=>{try{return+localStorage.getItem(k)||0}catch(e){return 0}};
 const set=(id,v)=>{document.getElementById(id).textContent=v};
-function scores(){set('b3',g('moja-runner'));
+function scores(){set('b3',g('moja-runner-season')===2?g('moja-runner'):0);
 }
 scores();
 addEventListener('pageshow',scores);
