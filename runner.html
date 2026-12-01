@@ -1096,7 +1096,7 @@ function triggerSuperJump(){
   sfx.super();hap(14);syncBoostRing();
 }
 function begin(){
-  reset();clearPtPool();st='run';hideOv();hazRender();hud(true);
+  reset();clearPtPool();st='run';hideOv();hazRender();hud(true);try{if(window.LB&&window.LB.start)window.LB.start()}catch(e){}
   if(debugWorld===null){
     const wi=worldInfo(worldForLv(1));
     worldCard={t:135,m:135,lv:1,title:wi.name.toUpperCase(),sub:'WORLD 1',col:`hsl(${HUES[wi.idx]} 85% 68%)`};
@@ -4236,13 +4236,14 @@ requestAnimationFrame(loop);
 <script type="module">
 import {initializeApp} from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js';
 import {getAuth,signInAnonymously} from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js';
-import {getDatabase,ref,set,query,orderByChild,limitToLast,onValue} from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js';
+import {getDatabase,ref,set,update,serverTimestamp,query,orderByChild,limitToLast,onValue} from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js';
 const app=initializeApp({ apiKey: "AIzaSyCOvrAzIcONtT-WBsofHmB7n2ORKCThAuo", authDomain: "portfolio-93573.firebaseapp.com", databaseURL: "https://portfolio-93573-default-rtdb.asia-southeast1.firebasedatabase.app", projectId: "portfolio-93573", appId: "1:635490769035:web:5c478313bccdab4b8b1c8e" });
 try{const ac=await import('https://www.gstatic.com/firebasejs/10.12.2/firebase-app-check.js');ac.initializeAppCheck(app,{provider:new ac.ReCaptchaEnterpriseProvider('6LfH4TouAAAAAM46xtMr5deQe6lo4Gb_UxG36FLN'),isTokenAutoRefreshEnabled:true})}catch(e){}
 const db=getDatabase(app),auth=getAuth(app);
 const ready=signInAnonymously(auth).then(()=>auth.currentUser).catch(()=>null);
 window.LB={
-  submit:async(key,name,score)=>{const u=await ready;return set(ref(db,'runner/'+key),u?{name,score,uid:u.uid}:{name,score})},
+  start:()=>ready.then(u=>u?set(ref(db,'runs/'+u.uid),{start:serverTimestamp()}):0).catch(()=>{}),
+  submit:async(key,name,score)=>{const u=await ready;if(!u)throw 0;return update(ref(db),{['runner/'+key]:{name,score,uid:u.uid},['runs/'+u.uid]:null})},
   watch:(ok,fail)=>onValue(query(ref(db,'runner'),orderByChild('score'),limitToLast(100)),snap=>{
     const rows=[];snap.forEach(c=>{const v=c.val()||{};rows.push({key:c.key,name:String(v.name||c.key),score:+v.score||0})});
     rows.reverse();ok(rows);
