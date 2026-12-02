@@ -533,6 +533,9 @@ html:not([data-theme="dark"]) .lfc-photo::after{content:"";position:absolute;ins
 #projects .card.pj-calc{--lc:#7b3fa0;--lt:#6f2c91}
 html[data-theme="dark"] #projects .card.pj-rc{--lt:#4ade80}
 html[data-theme="dark"] #projects .card.pj-calc{--lt:#c58bea}
+#projects .card.pj-pt{--lc:#d97706;--lt:#b45309}
+html[data-theme="dark"] #projects .card.pj-pt{--lt:#fbbf24}
+@media(min-width:1000px){.pjgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .pjc .pjimg{display:flex;align-items:center;justify-content:center;width:8.5rem;height:5.25rem;border:2px solid var(--lc);border-radius:.9rem;overflow:hidden;background:#fff;color:var(--lc)}
 .pjc .pjimg img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center}
 .pjc .pjimg svg{width:3rem;height:3rem}
@@ -564,9 +567,8 @@ html[data-theme="dark"] .pjc h3{color:#fff}
     <a href="#hero" class="logo"><div class="mn">MN</div><div><b>Mahathir Neloy</b></div></a>
     <nav>
       <a href="#about">About</a><a href="#projects">Featured Project</a><a href="#experience">Leadership</a>
-      <a href="infos.html" class="pill pill-d">Infos</a>
+      <a href="tools.html" class="pill pill-d">Tools</a>
       <a href="moja.html" class="pill pill-d">MOJA</a>
-      <a href="nsu.html" class="pill pill-d">NSU CG Calculator</a>
       <a href="#contact" class="pill pill-d">Contact</a>
     </nav>
     <button id="themebtn" type="button" aria-pressed="false" aria-label="Switch to dark theme" title="Switch to dark theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
@@ -574,7 +576,7 @@ html[data-theme="dark"] .pjc h3{color:#fff}
   </div>
   <div id="mmenu" class="hide">
     <a href="#about" class="mlink">About</a><a href="#projects" class="mlink">Featured Project</a>
-    <a href="#experience" class="mlink">Leadership</a><a href="infos.html" class="mlink">Infos</a><a href="moja.html" class="mlink">MOJA</a><a href="nsu.html" class="mlink">NSU CG Calculator</a><a href="#contact" class="mlink blue">Contact</a>
+    <a href="#experience" class="mlink">Leadership</a><a href="tools.html" class="mlink">Tools</a><a href="moja.html" class="mlink">MOJA</a><a href="#contact" class="mlink blue">Contact</a>
   </div>
 </header>
 
@@ -674,6 +676,13 @@ html[data-theme="dark"] .pjc h3{color:#fff}
         <h3>NSU CGPA Calculator</h3>
         <span class="pjorg">Web tool for North South University students</span>
         <span class="pjmeta">Semester GPA, CGPA, retakes and target CGPA</span>
+        <span class="pjgo">View project &rarr;</span>
+      </a>
+      <a class="card pjc pj-pt reveal d2" href="periodic-table-3d/index.html">
+        <span class="pjimg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="4" height="4"/><rect x="17" y="4" width="4" height="4"/><rect x="3" y="10" width="4" height="4"/><rect x="8.5" y="10" width="4" height="4"/><rect x="14" y="10" width="4" height="4"/><rect x="3" y="16" width="4" height="4"/><rect x="8.5" y="16" width="4" height="4"/><rect x="14" y="16" width="4" height="4"/></svg></span>
+        <h3>3D Periodic Table</h3>
+        <span class="pjorg">Interactive web tool, all 118 elements</span>
+        <span class="pjmeta">HTML, CSS, JavaScript, Three.js 3D Bohr atoms</span>
         <span class="pjgo">View project &rarr;</span>
       </a>
     </div>

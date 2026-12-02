@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D Periodic Table</title>
+  <meta name="description" content="Interactive 3D Periodic Table with rotating Bohr-model atoms, vivid element categories, heat maps, temperature state explorer, and annotated element cards.">
+  <meta property="og:title" content="3D Periodic Table">
+  <meta property="og:description" content="Explore all 118 chemical elements with interactive 3D Bohr models, heat maps, temperature states, and annotated element cards.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("pt3d_theme");
+        var isDark = saved === "dark" || (!saved && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        if (isDark) document.documentElement.setAttribute("data-theme", "dark");
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/table.css">
+  <link rel="stylesheet" href="css/panel.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <style id="pt3d-back-css">.pt3d-titlerow{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:0 0 8px}.pt3d-titlerow .pt3d-title{margin:0}.pt3d-back{font-size:13px;font-weight:500;color:var(--pt3d-focus-ring);text-decoration:none;white-space:nowrap}.pt3d-back:hover,.pt3d-back:focus-visible{text-decoration:underline}</style>
+</head>
+<body>
+  <div class="pt3d-app" id="pt3d-app">
+    <!-- Left Region: Periodic Table + Controls + Title + Legend -->
+    <main class="pt3d-stage" aria-label="Periodic Table">
+      <!-- Top-Right 3-Dot More Menu -->
+      <div class="pt3d-more-wrap">
+        <button
+          type="button"
+          class="pt3d-more-btn"
+          id="pt3d-more-btn"
+          aria-label="More options"
+          aria-haspopup="true"
+          aria-expanded="false"
+          aria-controls="pt3d-menu"
+          title="Display &amp; view options"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <circle cx="12" cy="5" r="2"></circle>
+            <circle cx="12" cy="12" r="2"></circle>
+            <circle cx="12" cy="19" r="2"></circle>
+          </svg>
+        </button>
+
+        <div class="pt3d-menu" id="pt3d-menu" role="menu" aria-label="Periodic table options">
+          <div class="pt3d-menu-section">
+            <span class="pt3d-menu-label">Theme</span>
+            <div class="pt3d-segmented" role="group" aria-label="Theme selection">
+              <button type="button" class="pt3d-seg-btn is-active" data-theme-choice="light">Light</button>
+              <button type="button" class="pt3d-seg-btn" data-theme-choice="dark">Dark</button>
+            </div>
+          </div>
+
+          <div class="pt3d-menu-section">
+            <span class="pt3d-menu-label">Color by</span>
+            <div class="pt3d-colorby-grid" id="pt3d-colorby-group" role="group" aria-label="Color mode">
+              <button type="button" class="pt3d-colorby-btn is-active" data-colorby="category">Category</button>
+              <button type="button" class="pt3d-colorby-btn" data-colorby="atomicMass">Atomic mass</button>
+              <button type="button" class="pt3d-colorby-btn" data-colorby="electronegativity">Electronegativity</button>
+              <button type="button" class="pt3d-colorby-btn" data-colorby="meltingC">Melting point</button>
+              <button type="button" class="pt3d-colorby-btn" data-colorby="boilingC">Boiling point</button>
+              <button type="button" class="pt3d-colorby-btn" data-colorby="densityGcm3">Density</button>
+            </div>
+          </div>
+
+          <div class="pt3d-menu-section">
+            <button type="button" class="pt3d-menu-item" id="pt3d-opt-tilt" role="menuitemcheckbox" aria-checked="true">
+              <span>3D tilt effect</span>
+              <span class="pt3d-switch" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="pt3d-menu-item" id="pt3d-opt-names" role="menuitemcheckbox" aria-checked="true">
+              <span>Show element names</span>
+              <span class="pt3d-switch" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="pt3d-menu-item" id="pt3d-opt-temp" role="menuitemcheckbox" aria-checked="false">
+              <span>Temperature state mode</span>
+              <span class="pt3d-switch" aria-hidden="true"></span>
+            </button>
+          </div>
+
+          <div class="pt3d-menu-section">
+            <button type="button" class="pt3d-menu-item" id="pt3d-opt-fullscreen" role="menuitem">
+              <span>Fullscreen</span>
+              <span class="pt3d-kbd">F</span>
+            </button>
+            <button type="button" class="pt3d-menu-item" id="pt3d-opt-help" role="menuitem">
+              <span>Keyboard shortcuts &amp; Help</span>
+              <span class="pt3d-kbd">?</span>
+            </button>
+            <button type="button" class="pt3d-menu-item" id="pt3d-opt-reset" role="menuitem">
+              <span>Reset view</span>
+              <span class="pt3d-kbd">R</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Table Area -->
+      <div class="pt3d-table-scroll" id="pt3d-table-scroll">
+        <div class="pt3d-table-perspective" id="pt3d-table-perspective">
+          <div class="pt3d-table-inner" id="pt3d-table-inner">
+            <!-- Top-Middle Empty Space Controls -->
+            <div class="pt3d-top-controls" id="pt3d-top-controls">
+              <div class="pt3d-toolbar-row">
+                <div class="pt3d-search-wrap">
+                  <svg class="pt3d-search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                    <circle cx="11" cy="11" r="7"></circle>
+                    <path d="M20 20l-3.5-3.5"></path>
+                  </svg>
+                  <input
+                    type="search"
+                    class="pt3d-search-input"
+                    id="pt3d-search-input"
+                    placeholder="Search name, symbol, # or category…"
+                    aria-label="Search elements"
+                    autocomplete="off"
+                    spellcheck="false"
+                  >
+                  <span class="pt3d-search-count pt3d-hidden" id="pt3d-search-count"></span>
+                  <button type="button" class="pt3d-search-clear pt3d-hidden" id="pt3d-search-clear" aria-label="Clear search">&times;</button>
+                  <span class="pt3d-search-kbd" aria-hidden="true">/</span>
+                </div>
+
+                <button
+                  type="button"
+                  class="pt3d-temp-toggle-btn"
+                  id="pt3d-temp-toggle-btn"
+                  aria-pressed="false"
+                  title="Toggle temperature state explorer (0 K – 6000 K)"
+                >
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M14 14.76V3.5a2 2 0 1 0-4 0v11.26a4.5 4.5 0 1 0 4 0z"></path>
+                  </svg>
+                  <span>Temp</span>
+                </button>
+              </div>
+
+              <!-- Optional Temperature Slider (hidden until toggled) -->
+              <div class="pt3d-temp-bar pt3d-hidden" id="pt3d-temp-bar">
+                <input
+                  type="range"
+                  class="pt3d-temp-slider"
+                  id="pt3d-temp-slider"
+                  min="0"
+                  max="6000"
+                  step="1"
+                  value="293"
+                  aria-label="Temperature in Kelvin"
+                >
+                <span class="pt3d-temp-readout" id="pt3d-temp-readout">20 °C</span>
+                <button type="button" class="pt3d-room-btn" id="pt3d-room-btn" title="Snap to 293 K (20 °C)">Room temp</button>
+                <div class="pt3d-temp-key" aria-label="State legend">
+                  <span><i class="pt3d-temp-dot is-solid"></i>Solid</span>
+                  <span><i class="pt3d-temp-dot is-liquid"></i>Liquid</span>
+                  <span><i class="pt3d-temp-dot is-gas"></i>Gas</span>
+                </div>
+              </div>
+
+              <!-- Heat-map Color Legend (shown when Color by != Category) -->
+              <div class="pt3d-heatmap-bar pt3d-hidden" id="pt3d-heatmap-bar">
+                <span class="pt3d-heatmap-title" id="pt3d-heatmap-title">Atomic mass</span>
+                <span class="pt3d-heatmap-minmax" id="pt3d-heatmap-min">1.0</span>
+                <div class="pt3d-heatmap-gradient" aria-hidden="true"></div>
+                <span class="pt3d-heatmap-minmax" id="pt3d-heatmap-max">294</span>
+                <button type="button" class="pt3d-heatmap-reset" id="pt3d-heatmap-reset" aria-label="Return to category colors" title="Return to category colors">&times;</button>
+              </div>
+            </div>
+
+            <!-- 18-Group + f-Block Periodic Grid -->
+            <div class="pt3d-grid" id="pt3d-grid" role="grid" aria-label="Periodic table of elements"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Mini-Map -->
+      <div class="pt3d-minimap" id="pt3d-minimap" aria-hidden="true">
+        <div class="pt3d-minimap-canvas" id="pt3d-minimap-canvas">
+          <div class="pt3d-minimap-viewport" id="pt3d-minimap-viewport"></div>
+        </div>
+      </div>
+
+      <!-- Footer: App Title + Category Legend -->
+      <footer class="pt3d-footer">
+        <div class="pt3d-titlerow"><h1 class="pt3d-title">3D Periodic Table</h1><a class="pt3d-back" href="../tools.html">&larr; Tools</a></div>
+        <div class="pt3d-legend" id="pt3d-legend" role="group" aria-label="Element categories"></div>
+      </footer>
+    </main>
+
+    <!-- Right Region: Detail Panel (and Mobile Bottom Sheet) -->
+    <aside class="pt3d-panel" id="pt3d-panel" aria-label="Element details" aria-live="polite" data-sheet="peek">
+      <div class="pt3d-sheet-handle" id="pt3d-sheet-handle" role="button" tabindex="0" aria-label="Drag or tap to resize element details">
+        <span class="pt3d-sheet-pill"></span>
+      </div>
+
+      <!-- Empty state (when DEFAULT_ELEMENT is null) -->
+      <div class="pt3d-empty-state pt3d-hidden" id="pt3d-empty-state">
+        <svg class="pt3d-empty-atom" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <ellipse cx="32" cy="32" rx="24" ry="9" transform="rotate(30 32 32)"></ellipse>
+          <ellipse cx="32" cy="32" rx="24" ry="9" transform="rotate(-30 32 32)"></ellipse>
+          <ellipse cx="32" cy="32" rx="24" ry="9" transform="rotate(90 32 32)"></ellipse>
+          <circle cx="32" cy="32" r="5" fill="currentColor"></circle>
+        </svg>
+        <p>Select an element to explore its 3D atomic structure, properties, and element card.</p>
+      </div>
+
+      <!-- Active Element Content -->
+      <div class="pt3d-panel-content" id="pt3d-panel-content">
+        <div class="pt3d-panel-header">
+          <h2 class="pt3d-el-heading" id="pt3d-el-heading">
+            <span id="pt3d-el-title-text">Germanium (Ge)</span><sup class="pt3d-el-z" id="pt3d-el-z">32</sup>
+          </h2>
+
+          <div class="pt3d-panel-nav">
+            <button type="button" class="pt3d-icon-btn" id="pt3d-prev-btn" aria-label="Previous element" title="Previous element">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M15 18l-6-6 6-6"></path>
+              </svg>
+            </button>
+            <button type="button" class="pt3d-icon-btn" id="pt3d-next-btn" aria-label="Next element" title="Next element">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M9 18l6-6-6-6"></path>
+              </svg>
+            </button>
+            <button type="button" class="pt3d-icon-btn pt3d-sheet-close" id="pt3d-sheet-close" aria-label="Close element details" title="Close">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M18 6L6 18M6 6l12 12"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="pt3d-el-cat">
+          <span class="pt3d-el-cat-dot" id="pt3d-el-cat-dot" aria-hidden="true"></span>
+          <span id="pt3d-el-cat-name">Metalloid</span>
+        </div>
+
+        <!-- 3D Bohr Model Viewport -->
+        <div class="pt3d-bohr-wrap" id="pt3d-bohr-wrap">
+          <div class="pt3d-bohr-canvas-host" id="pt3d-bohr-host"></div>
+
+          <div class="pt3d-bohr-controls">
+            <button type="button" class="pt3d-bohr-ctrl-btn" id="pt3d-bohr-play-btn" aria-label="Pause 3D animation" title="Pause / Play">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" id="pt3d-bohr-play-icon" aria-hidden="true">
+                <rect x="6" y="5" width="4" height="14" rx="1"></rect>
+                <rect x="14" y="5" width="4" height="14" rx="1"></rect>
+              </svg>
+            </button>
+            <button type="button" class="pt3d-bohr-ctrl-btn" id="pt3d-bohr-reset-btn" aria-label="Reset 3D camera view" title="Reset view">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M3 12a9 9 0 1 0 3-6.7L3 8"></path>
+                <path d="M3 3v5h5"></path>
+              </svg>
+            </button>
+            <button type="button" class="pt3d-bohr-ctrl-btn" id="pt3d-bohr-fs-btn" aria-label="Fullscreen 3D model" title="Fullscreen 3D view">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"></path>
+              </svg>
+            </button>
+          </div>
+
+          <div class="pt3d-bohr-counts" id="pt3d-bohr-counts">Protons 32 · Neutrons 41 · Electrons 32</div>
+          <div class="pt3d-bohr-tooltip" id="pt3d-bohr-tooltip"></div>
+        </div>
+        <p class="pt3d-bohr-caption">Bohr model representation</p>
+
+        <!-- Fun Fact -->
+        <p class="pt3d-funfact" id="pt3d-funfact"></p>
+
+        <!-- Properties Section -->
+        <div class="pt3d-props">
+          <div class="pt3d-props-header">
+            <span class="pt3d-props-title">Properties</span>
+            <div class="pt3d-unit-toggle" id="pt3d-unit-toggle" role="group" aria-label="Temperature unit">
+              <button type="button" class="pt3d-unit-btn is-active" data-unit="C">°C</button>
+              <button type="button" class="pt3d-unit-btn" data-unit="F">°F</button>
+              <button type="button" class="pt3d-unit-btn" data-unit="K">K</button>
+            </div>
+          </div>
+          <dl class="pt3d-props-list" id="pt3d-props-list"></dl>
+        </div>
+
+        <div class="pt3d-panel-actions">
+          <button type="button" class="pt3d-btn-outline" id="pt3d-view-card-btn">View element card</button>
+          <button type="button" class="pt3d-btn-subtle" id="pt3d-expand-card-top-btn">Expand card</button>
+        </div>
+
+        <!-- Inline Annotated Element Card Section (Image 2 style) -->
+        <section class="pt3d-card-section" id="pt3d-card-section" aria-label="Annotated element card">
+          <div class="pt3d-card-section-head">
+            <h3 class="pt3d-card-section-title">Element card</h3>
+            <div class="pt3d-card-toolbar">
+              <button type="button" class="pt3d-btn-subtle" id="pt3d-card-expand-btn">Expand</button>
+              <button type="button" class="pt3d-btn-subtle" id="pt3d-card-dl-svg-btn" title="Download card as SVG">SVG</button>
+              <button type="button" class="pt3d-btn-subtle" id="pt3d-card-dl-png-btn" title="Download card as PNG">PNG</button>
+            </div>
+          </div>
+          <div id="pt3d-card-inline-host"></div>
+        </section>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Tile Hover Tooltip -->
+  <div class="pt3d-tile-tooltip" id="pt3d-tile-tooltip" role="tooltip"></div>
+
+  <!-- Expanded Element Card Modal -->
+  <div class="pt3d-modal-backdrop" id="pt3d-card-modal-backdrop" aria-hidden="true">
+    <div class="pt3d-modal" role="dialog" aria-modal="true" aria-labelledby="pt3d-card-modal-title">
+      <div class="pt3d-modal-head">
+        <h2 class="pt3d-modal-title" id="pt3d-card-modal-title">Carbon</h2>
+        <div class="pt3d-card-toolbar">
+          <button type="button" class="pt3d-btn-subtle" id="pt3d-modal-dl-svg-btn">Download SVG</button>
+          <button type="button" class="pt3d-btn-subtle" id="pt3d-modal-dl-png-btn">Download PNG</button>
+          <button type="button" class="pt3d-icon-btn" id="pt3d-card-modal-close" aria-label="Close element card modal">&times;</button>
+        </div>
+      </div>
+      <div id="pt3d-card-modal-host"></div>
+    </div>
+  </div>
+
+  <!-- Keyboard Shortcuts & Help Modal -->
+  <div class="pt3d-modal-backdrop" id="pt3d-help-modal-backdrop" aria-hidden="true">
+    <div class="pt3d-modal pt3d-modal-sm" role="dialog" aria-modal="true" aria-labelledby="pt3d-help-modal-title">
+      <div class="pt3d-modal-head">
+        <h2 class="pt3d-modal-title" id="pt3d-help-modal-title">Keyboard Shortcuts &amp; Tips</h2>
+        <button type="button" class="pt3d-icon-btn" id="pt3d-help-modal-close" aria-label="Close help modal">&times;</button>
+      </div>
+      <table class="pt3d-shortcuts-table">
+        <tbody>
+          <tr><td><span class="pt3d-kbd">↑</span> <span class="pt3d-kbd">↓</span> <span class="pt3d-kbd">←</span> <span class="pt3d-kbd">→</span></td><td>Move selection across the periodic table</td></tr>
+          <tr><td><span class="pt3d-kbd">Enter</span> / <span class="pt3d-kbd">Space</span></td><td>Select the focused element tile</td></tr>
+          <tr><td><span class="pt3d-kbd">←</span> / <span class="pt3d-kbd">→</span> (in panel)</td><td>Previous / next element by atomic number</td></tr>
+          <tr><td><span class="pt3d-kbd">/</span></td><td>Focus search box</td></tr>
+          <tr><td><span class="pt3d-kbd">Esc</span></td><td>Close modal/menu or clear category filter</td></tr>
+          <tr><td><span class="pt3d-kbd">F</span></td><td>Toggle fullscreen</td></tr>
+          <tr><td><span class="pt3d-kbd">R</span></td><td>Reset filters, search, and heat map</td></tr>
+          <tr><td>3D Bohr viewport</td><td>Drag to rotate · Scroll/pinch to zoom · Hover shells or nucleus</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Scripts (classic non-module for file:// and static hosting compatibility) -->
+  <script src="libs/three.min.js"></script>
+  <script src="libs/OrbitControls.js"></script>
+  <script src="data/elements.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/bohr3d.js"></script>
+  <script src="js/card.js"></script>
+  <script src="js/table.js"></script>
+  <script src="js/panel.js"></script>
+  <script src="js/controls.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

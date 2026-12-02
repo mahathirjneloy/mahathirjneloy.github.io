@@ -1,0 +1,247 @@
+/*
+ * 3D Periodic Table - Base styles, bundled Roboto fonts, CSS tokens, Light/Dark themes.
+ * All classes prefixed with pt3d- for safe standalone and iframe embedding.
+ */
+
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../assets/fonts/roboto-400i-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../assets/fonts/roboto-400i-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('../assets/fonts/roboto-300-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('../assets/fonts/roboto-300-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../assets/fonts/roboto-400-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../assets/fonts/roboto-400-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('../assets/fonts/roboto-500-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('../assets/fonts/roboto-500-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../assets/fonts/roboto-700-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../assets/fonts/roboto-700-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  color-scheme: light;
+  --pt3d-font: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+  --pt3d-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* Surfaces & Typography (Light Theme) */
+  --pt3d-bg-stage: #ffffff;
+  --pt3d-bg-panel: #f1f3f6;
+  --pt3d-bg-surface: #ffffff;
+  --pt3d-bg-surface-alt: #e8ecf1;
+  --pt3d-bg-pill: #eceff4;
+  --pt3d-text-primary: #202124;
+  --pt3d-text-secondary: #5f6368;
+  --pt3d-text-muted: #70757a;
+  --pt3d-border: #dadce0;
+  --pt3d-border-strong: #c4c7cc;
+  --pt3d-shadow-sm: 0 2px 6px rgba(32, 33, 36, 0.08);
+  --pt3d-shadow-md: 0 8px 24px rgba(32, 33, 36, 0.12);
+  --pt3d-shadow-lg: 0 18px 48px rgba(32, 33, 36, 0.18);
+  --pt3d-focus-ring: #1a73e8;
+  --pt3d-card-line: #1f2328;
+  --pt3d-card-ink: #111317;
+  --pt3d-bohr-ring: #9aa0a6;
+  --pt3d-active-accent: #955600;
+
+  /* Vivid Category Palette (tuned for >= 4.5:1 WCAG AA contrast on light surfaces) */
+  --cat-alkali-bg: #CDF7F4;
+  --cat-alkali-accent: #007370;
+  --cat-alkaline-earth-bg: #FFD3DA;
+  --cat-alkaline-earth-accent: #BF0E36;
+  --cat-transition-bg: #E3D4FF;
+  --cat-transition-accent: #6B21E8;
+  --cat-post-transition-bg: #CFF5D5;
+  --cat-post-transition-accent: #0E7835;
+  --cat-metalloid-bg: #FFEFA8;
+  --cat-metalloid-accent: #955600;
+  --cat-reactive-nonmetal-bg: #CFE3FF;
+  --cat-reactive-nonmetal-accent: #1158CA;
+  --cat-noble-gas-bg: #FFD0EA;
+  --cat-noble-gas-accent: #B6105B;
+  --cat-lanthanide-bg: #D0EBFF;
+  --cat-lanthanide-accent: #0B5C8E;
+  --cat-actinide-bg: #FFD9C2;
+  --cat-actinide-accent: #B23B0C;
+  --cat-unknown-bg: #E0E3E8;
+  --cat-unknown-accent: #525A67;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --pt3d-bg-stage: #0d111a;
+  --pt3d-bg-panel: #151b28;
+  --pt3d-bg-surface: #1c2435;
+  --pt3d-bg-surface-alt: #242e42;
+  --pt3d-bg-pill: #232c3f;
+  --pt3d-text-primary: #eef2f8;
+  --pt3d-text-secondary: #b4bed0;
+  --pt3d-text-muted: #8b96ab;
+  --pt3d-border: #2c364c;
+  --pt3d-border-strong: #3d4a66;
+  --pt3d-shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.35);
+  --pt3d-shadow-md: 0 10px 28px rgba(0, 0, 0, 0.45);
+  --pt3d-shadow-lg: 0 20px 52px rgba(0, 0, 0, 0.65);
+  --pt3d-focus-ring: #6bb3ff;
+  --pt3d-card-line: #cfd7e6;
+  --pt3d-card-ink: #f4f7fc;
+  --pt3d-bohr-ring: #7c879c;
+
+  /* Vivid Neon-Tinted Dark Theme Palette (>= 6:1 contrast) */
+  --cat-alkali-bg: #0D2F31;
+  --cat-alkali-accent: #45F3EA;
+  --cat-alkaline-earth-bg: #38131D;
+  --cat-alkaline-earth-accent: #FF6B8B;
+  --cat-transition-bg: #24183D;
+  --cat-transition-accent: #B68EFF;
+  --cat-post-transition-bg: #10311A;
+  --cat-post-transition-accent: #56E887;
+  --cat-metalloid-bg: #332509;
+  --cat-metalloid-accent: #FFD154;
+  --cat-reactive-nonmetal-bg: #122745;
+  --cat-reactive-nonmetal-accent: #6BB3FF;
+  --cat-noble-gas-bg: #38132B;
+  --cat-noble-gas-accent: #FF72B8;
+  --cat-lanthanide-bg: #0E293D;
+  --cat-lanthanide-accent: #5CC8FF;
+  --cat-actinide-bg: #381C0E;
+  --cat-actinide-accent: #FF9861;
+  --cat-unknown-bg: #232830;
+  --cat-unknown-accent: #B8C1CE;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  font-family: var(--pt3d-font);
+  background: var(--pt3d-bg-stage);
+  color: var(--pt3d-text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.pt3d-app {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  min-height: 100vh;
+  background: var(--pt3d-bg-stage);
+  color: var(--pt3d-text-primary);
+  overflow: hidden;
+  position: relative;
+}
+
+.pt3d-app button,
+.pt3d-app input {
+  font-family: inherit;
+}
+
+.pt3d-app :focus-visible {
+  outline: 2px solid var(--pt3d-focus-ring);
+  outline-offset: 2px;
+}
+
+.pt3d-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.pt3d-hidden {
+  display: none !important;
+}
+
+/* Custom sleek scrollbar for right panel */
+.pt3d-panel::-webkit-scrollbar {
+  width: 8px;
+}
+.pt3d-panel::-webkit-scrollbar-track {
+  background: transparent;
+}
+.pt3d-panel::-webkit-scrollbar-thumb {
+  background: rgba(120, 130, 145, 0.28);
+  border-radius: 999px;
+}
+.pt3d-panel::-webkit-scrollbar-thumb:hover {
+  background: rgba(120, 130, 145, 0.48);
+}
