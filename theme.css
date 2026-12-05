@@ -27,3 +27,5 @@ input:focus,textarea:focus,select:focus{border-color:var(--gr);box-shadow:0 0 0 
 .card,.panel,.game,.cpanel,#heropanel,.stat,.bar,#mmenu{background-color:#060d0a!important}
 /* mobile-fix */
 @media(max-width:767px){html body{background-image:none}body::before,#heropanel::after{display:none!important}}
+/* perf-1 */
+html::before{will-change:transform;transform:translateZ(0)}

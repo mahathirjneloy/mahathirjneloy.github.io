@@ -9,7 +9,7 @@
 <link rel="canonical" href="https://mahathirjneloy.github.io/project-rc-car.html">
 <script>try{if(localStorage.getItem('nsu-theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%23000'/><rect x='1' y='1' width='30' height='30' rx='8' fill='none' stroke='%2310b981' stroke-width='2'/><circle cx='25' cy='7' r='2' fill='%2334d399'/><text x='15' y='21' font-family='system-ui,sans-serif' font-weight='700' font-size='13' fill='%23b7f5d6' text-anchor='middle'>MN</text></svg>">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=Montserrat:wght@700;800&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=Montserrat:wght@700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=Montserrat:wght@700;800&display=swap"></noscript>
 <link rel="stylesheet" href="theme.css">
 <link rel="stylesheet" href="cursor.css?v=150623">
 <style>
@@ -85,7 +85,7 @@ function get(u){return fetch(u,{credentials:'same-origin',priority:'low'}).then(
 function warm(u){var t=Date.now();if(!u||got[u]>t-300000)return;got[u]=t;get(u).then(function(h){var re=/(?:rel="stylesheet" href|script src)="([^":]+)"/g,m,a;while((m=re.exec(h))){a=new URL(m[1],u).href;if(!got[a]){got[a]=t;get(a).catch(function(){})}}}).catch(function(){delete got[u]})}
 function hint(e){var a=e.target.closest&&e.target.closest('a[href]');if(a)warm(page(a))}
 ['pointerover','touchstart','focusin'].forEach(function(n){D.addEventListener(n,hint,{passive:true,capture:true})});
-function all(){if(slow||D.hidden)return;[].forEach.call(D.querySelectorAll('a[href]'),function(a){warm(page(a))})}
+function all(){}
 function later(){setTimeout(function(){if(window.requestIdleCallback)requestIdleCallback(all,{timeout:2000});else all()},800)}
 function start(){if(D.readyState==='complete')later();else addEventListener('load',later,{once:true})}
 if(D.prerendering)D.addEventListener('prerenderingchange',start,{once:true});else start();

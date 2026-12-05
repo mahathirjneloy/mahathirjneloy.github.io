@@ -34,7 +34,7 @@ a{color:inherit;text-decoration:none}img{display:block}
 .hide{display:none!important}
 section{padding:5rem 0}
 /* Pills & buttons */
-.pill{display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;font-weight:500;cursor:pointer;transition:all .2s;position:relative;overflow:hidden;border:1px solid transparent}
+.pill{display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;font-weight:500;cursor:pointer;transition:background-color .2s,color .2s,border-color .2s,box-shadow .2s,transform .2s,opacity .2s;position:relative;overflow:hidden;border:1px solid transparent}
 .pill-w{background:#ffffff;color:#111111;padding:1rem 1.75rem;font-size:.9rem}.pill-w:hover{background:var(--b1);box-shadow:0 0 40px -6px rgba(52,211,153,.7)}
 .pill-d{background:#1c1d24;color:#ffffff;border-color:var(--line);padding:.5rem 1.1rem;font-size:.75rem;font-family:var(--mono)}.pill-d:hover{background:#ffffff;color:#000000}
 .ripple-effect{position:absolute;border-radius:50%;background:rgba(16,185,129,.35);transform:scale(0);animation:rp .6s linear;pointer-events:none}
@@ -544,6 +544,94 @@ html[data-theme="dark"] .pjc h3{color:#fff}
 .pjc .pjorg{color:var(--lt);font-size:.98rem;line-height:1.5}
 .pjc .pjmeta{font-size:.9rem;line-height:1.5;color:var(--mut)}
 .pjc .pjgo{margin-top:auto;padding-top:.35rem;color:var(--lt);font-weight:600;font-size:.95rem}
+</style><style id="perf-1">body::before{will-change:transform;transform:translateZ(0)}html:not([data-theme="dark"])::before{filter:none;opacity:.12}.card>.spot{will-change:auto}.card:hover>.spot{will-change:transform,opacity}</style><style id="open-layout">
+/* open layout: no frames on text, light cards only for clickable projects */
+html:root body{--hair:color-mix(in srgb,var(--b3) 24%,transparent)}
+
+/* remove cut corners and glass edges */
+html:root body :is(.card,.panel,.cpanel,.lfc-photo){clip-path:none!important}
+html:root body :is(.card,.panel,.cpanel,.lfc-photo)::after{display:none!important}
+
+/* hero, about text, leadership, contact: directly on the page */
+html:root body #heropanel,
+html:root body .card.lfc-card,
+html:root body .card.xc,
+html:root body #contact .cpanel.cmini,
+html:root body .stat{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+html:root body :is(.lfc-card,.xc,.cpanel)>.spot{display:none}
+html:root body .card.lfc-card{padding:.5rem 0!important}
+
+/* leadership: thin coloured dividing lines */
+html:root body .card.xc{border-top:1px solid color-mix(in srgb,var(--lc) 55%,transparent)!important;padding:1.6rem 0 .75rem!important}
+html:root body .chap{column-gap:2.25rem}
+html:root body .lg{border-width:1px;border-radius:.75rem}
+html:root body .lfr{border:1px solid var(--hair);border-radius:.9rem;box-shadow:none}
+
+/* section dividers */
+html:root body :is(#projects,#experience) .sec-head{border-bottom:1px solid var(--hair);padding-bottom:1rem;margin-bottom:2rem}
+html:root body #contact .cpanel.cmini{border-top:1px solid var(--hair)!important}
+
+/* photos: clean edge */
+html:root body .lfc-photo{border:1px solid var(--hair)!important;border-radius:.9rem;box-shadow:none!important}
+
+/* project cards: the only boxes, because they are clickable */
+html:root body #projects .card.pjc{border:1px solid color-mix(in srgb,var(--lc) 28%,transparent)!important;border-left:3px solid var(--lc)!important;border-radius:.9rem!important;background-image:none!important;box-shadow:none!important;transition:translate .2s,border-color .2s,box-shadow .2s,opacity .7s,transform .7s}
+html:root body #projects .card.pjc:is(:hover,:focus-visible){translate:0 -4px;border-color:var(--lc)!important;box-shadow:0 14px 28px -20px var(--lc)!important}
+html:root body .pjc .pjimg{border:1px solid color-mix(in srgb,var(--lc) 35%,transparent);border-radius:.65rem}
+html:root body .pjc .pjgo{align-self:stretch;text-align:right}
+/* refine */
+html:root body{text-rendering:optimizeLegibility}
+html:root body .lfc-js:not(.lfc-static) .lfc-cp:not(.on) :is(.lfc-card,.lfc-photo){opacity:1!important}
+html:root body header.nav-hide{opacity:0;visibility:hidden;pointer-events:none;transition:transform .3s,opacity .25s,visibility .25s}
+html:root body .status{background:none;border:0;padding:0;margin-bottom:.9rem;display:inline-flex;align-items:center;gap:.7rem;box-shadow:none}
+html:root body .status::before{content:"";width:2.2rem;height:2px;background:var(--b3)}
+html:root body .status span{font-size:1.05rem;font-weight:500;color:var(--b3)}
+html:root body #heropanel .bio{max-width:34rem;line-height:1.6;text-wrap:balance}
+html:root body h2{letter-spacing:-.025em;text-wrap:balance}
+html:root body .lfc-card h3{font-size:1.55rem;color:var(--b3)}
+html:root body .lfc-card p{font-size:1.08rem;line-height:1.75;color:var(--txt)}
+html:root body::before,html:root::before{opacity:.07!important}
+
+/* matching corners on header and buttons */
+html:root body header .bar{border-width:1px;border-radius:1rem!important}
+html:root body header :is(.pill,.btn,button,nav a[class]),html:root body #totop,html:root body #contact a{border-radius:.65rem!important}
+html:root body header :is(.pill,.btn,button),html:root body #totop{border-width:1px}
+</style>
+<style id="pcb-name">
+#name{line-height:0;text-shadow:none;margin-block:.5rem}
+#name .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.pcb{display:block;width:100%;max-width:32.5rem;height:auto;overflow:visible}
+@media(min-width:768px){.pcb{max-width:min(32.5rem,39vw)}}
+.pcb-t1{stroke:#0b1512;stroke-width:22}
+.pcb-t2{stroke:#0b7a57;stroke-width:22}
+.pcb-wire{stroke:#0b7a57;stroke-width:7}
+.pcb-link{stroke:#0b7a57;stroke-width:5}
+#pcb-cur line{stroke:#7dffc8;stroke-width:6;stroke-linecap:butt}
+.pcb-pads{fill:#fff;stroke:#0b7a57;stroke-width:5}
+.pcb-source{fill:#7dffc8;stroke:#0b7a57;stroke-width:5}
+html[data-theme="dark"] .pcb-t1{stroke:#e6f7f0}
+html[data-theme="dark"] .pcb-t2,html[data-theme="dark"] .pcb-wire,html[data-theme="dark"] .pcb-link{stroke:#17a876}
+html[data-theme="dark"] #pcb-cur .c1{stroke:#17a876}
+html[data-theme="dark"] #pcb-cur .c2{stroke:#c4ffe5}
+html[data-theme="dark"] .pcb-pads{fill:#07130f;stroke:#4dffb4}
+html[data-theme="dark"] .pcb-source{fill:#c4ffe5;stroke:#17a876}
+
+.pcb{--loop:20s}
+.pcb-run{stroke:#7dffc8;stroke-width:6}
+.pcb-run use{animation:var(--loop) linear infinite}
+.pcb-run .t1{stroke-dasharray:12 988;animation-name:pcbt1}
+.pcb-run .t2{stroke-dasharray:26 974;animation-name:pcbt2;opacity:.55}
+.pcb-run .t3{stroke-dasharray:44 956;animation-name:pcbt3;opacity:.3}
+@keyframes pcbt1{from{stroke-dashoffset:12}to{stroke-dashoffset:-988}}
+@keyframes pcbt2{from{stroke-dashoffset:26}to{stroke-dashoffset:-974}}
+@keyframes pcbt3{from{stroke-dashoffset:44}to{stroke-dashoffset:-956}}
+html[data-theme="dark"] .pcb-run.a{stroke:#17a876}
+html[data-theme="dark"] .pcb-run.b{stroke:#c4ffe5}
+html[data-theme="dark"] .pcb-wire,html[data-theme="dark"] .pcb-link{stroke:#0e6b4a}
+</style><style id="pcb-wire-color">
+.pcb .pcb-wire,.pcb .pcb-link,.pcb .pcb-pads{stroke:#b4c6be}
+.pcb .pcb-run{filter:drop-shadow(0 0 4px #10b981)}
+html[data-theme="dark"] .pcb .pcb-wire,html[data-theme="dark"] .pcb .pcb-link,html[data-theme="dark"] .pcb .pcb-pads{stroke:#2b4a40}
 </style></head>
 <body>
 
@@ -588,9 +676,16 @@ html[data-theme="dark"] .pjc h3{color:#fff}
       <canvas id="dust" aria-hidden="true"></canvas>
       <div class="hero-in">
         <div class="status"><span>Hey, I’m</span></div>
-        <h1 id="name"><span class="nw">Mahathir</span>
-          <span class="g nw">Neloy</span>
-        </h1>
+        <h1 id="name" aria-label="Mahathir Neloy"><span class="sr">Mahathir Neloy</span>
+<svg class="pcb" viewBox="-14 -14 738 290" aria-hidden="true" focusable="false">
+<defs><path id="pcb-first" d="M0 100V0L35 38L70 0V100M110 100V20L130 0H150L170 20V100M110 60H170M210 0V100M270 0V100M210 50H270M310 100V20L330 0H350L370 20V100M310 60H370M410 0H470M440 0V100M510 0V100M570 0V100M510 50H570M610 0V100M650 100V0H695L710 15V40L695 55H650M680 55L710 85V100"/><path id="pcb-last" d="M130 250V150L190 250V150M285 150H245L230 165V235L245 250H285M230 200H272M325 150V235L340 250H380M438 150H462L480 168V232L462 250H438L420 232V168ZM520 150V170L550 200L580 170V150M550 200V250"/></defs>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path id="pcb-link" class="pcb-link" d="M70 100H110M170 100H210M270 100H310M370 100H440M440 100H510M570 100H610M610 100H650M710 100V125H0V150M190 250H245M285 250H340M380 250H438M462 250H550"/><path class="pcb-link" d="M710 262V282H-16V100H0"/><path id="pcb-wire" class="pcb-wire" d="M550 250V262L562 274H698L710 262M130 250V262L118 274H12L0 262V150"/>
+<use href="#pcb-first" class="pcb-t1"/><use href="#pcb-last" class="pcb-t2"/>
+<defs><path id="pcb-loop" pathLength="1000" d="M0 100V0L35 38L70 0V100H110V60H170H110V20L130 0H150L170 20V100H210V0V50H270V0V100H310V60H370H310V20L330 0H350L370 20V100H440V0H410H470H440V100H510V0V50H570V0V100H610V0V100H650V0H695L710 15V40L695 55H650H680L710 85V100V125H0V150V262L12 274H118L130 262V250V150L190 250V150V250H245L230 235V200H272H230V165L245 150H285H245L230 165V235L245 250H340L325 235V150V235L340 250H438H462L480 232V168L462 150H438L420 168V232L438 250H550V200L520 170V150V170L550 200L580 170V150V170L550 200V262L562 274H698L710 262V282H-16V100Z"/><clipPath id="pcb-top"><rect x="-8" y="-20" width="740" height="133"/></clipPath><clipPath id="pcb-rest"><path d="M-20 -20H-8V113H730V300H-20Z"/></clipPath></defs><g class="pcb-run a" clip-path="url(#pcb-top)"><use href="#pcb-loop" class="t3"/><use href="#pcb-loop" class="t2"/><use href="#pcb-loop" class="t1"/></g><g class="pcb-run b" clip-path="url(#pcb-rest)"><use href="#pcb-loop" class="t3"/><use href="#pcb-loop" class="t2"/><use href="#pcb-loop" class="t1"/></g>
+</g>
+<g class="pcb-pads"><circle cx="0" cy="100" r="9"/><circle cx="70" cy="100" r="9"/><circle cx="210" cy="0" r="9"/><circle cx="410" cy="0" r="9"/><circle cx="470" cy="0" r="9"/><circle cx="710" cy="100" r="9"/><circle cx="285" cy="150" r="9"/><circle cx="380" cy="250" r="9"/><circle cx="580" cy="150" r="9"/><circle cx="0" cy="150" r="9"/><circle cx="710" cy="262" r="9"/></g>
+<circle class="pcb-source" cx="0" cy="100" r="12"/></svg></h1>
         <p class="bio">Electrical & Electronic Engineering student at <strong>North South University</strong>.</p>
       </div>
     </div>
@@ -873,7 +968,7 @@ document.querySelectorAll('.btn').forEach(b => b.addEventListener('click', funct
 
 // Electric solar system: components orbit a power core; the name is built from components
 (function(){
-  const cv=$('dust'),ctx=cv.getContext('2d'),panel=$('heropanel'),h1=$('name'),TAU=6.2832,rnd=Math.random,D=Math.min(devicePixelRatio||1,2),TILT=-.2,FAM='"Google Sans",Outfit,system-ui,sans-serif';
+  const cv=$('dust'),ctx=cv.getContext('2d'),panel=$('heropanel'),h1=$('name'),TAU=6.2832,rnd=Math.random,D=Math.min(devicePixelRatio||1,2)*1.25,TILT=-.2,FAM='"Google Sans",Outfit,system-ui,sans-serif';
   const CT=Math.cos(TILT),ST=Math.sin(TILT);
   const isL=()=>document.documentElement.getAttribute('data-theme')!=='dark';let lt=isL();
   const rr=(x,a,b,w,h,r)=>{x.beginPath();x.moveTo(a+r,b);x.arcTo(a+w,b,a+w,b+h,r);x.arcTo(a+w,b+h,a,b+h,r);x.arcTo(a,b+h,a,b,r);x.arcTo(a,b,a+w,b,r);x.closePath()};
@@ -971,7 +1066,7 @@ document.querySelectorAll('.btn').forEach(b => b.addEventListener('click', funct
     x=>{[2.5,6,9.5].forEach(y=>ln(x,[[0,y],[18,y]],'#bfc5cb',1.1));x.fillStyle='#17181a';x.beginPath();x.arc(26,6,6.5,-1.57,1.57);x.lineTo(18,12.5);x.lineTo(18,-.5);x.closePath();x.fill();x.strokeStyle='#444';x.stroke()},
     led('#ff4d4d'),led('#3dff8f'),led('#ffd23d'),led('#4da3ff')];
   const TC=['#e0b982','#9ca3af','#34d399','#ff4d4d','#3dff8f','#ffd23d','#4da3ff'];
-  let NC=null,nctx=null,DF=null,DL=[],TL=[],GX=0,GY=0,EXT=[],BX0=0,BX1=0,BY0=0,BY1=0,SX0=0,SX1=0,SY0=0,SY1=0,rx0=0,rx1=0,ry0=0,ry1=0,W,H,cx,cy,sc,cd,CAP=1.5,Rc=40,RAD=80,rings=[],O=[],SH=[],S=[],M=[],P=[],PS=[],CG=null,BOLT=null,RC=null,rcx=0,rcy=0,rcw=0,rch=0,arcs=[],nextArc=0,nextStar=2,last=0,lastDraw=0,raf=0,fT=0,fN=0,running=false,ready=false,mouse={x:-999,y:-999};
+  let NC=null,nctx=null,DF=null,DL=[],TL=[],GX=0,GY=0,EXT=[],BX0=0,BX1=0,BY0=0,BY1=0,SX0=0,SX1=0,SY0=0,SY1=0,rx0=0,rx1=0,ry0=0,ry1=0,W,H,cx,cy,sc,cd,CAP=2,Rc=40,RAD=80,rings=[],O=[],SH=[],S=[],M=[],P=[],PS=[],CG=null,BOLT=null,RC=null,rcx=0,rcy=0,rcw=0,rch=0,arcs=[],nextArc=0,nextStar=2,last=0,lastDraw=0,raf=0,fT=0,fN=0,running=false,ready=false,mouse={x:-999,y:-999};
   const BUD=6;let DS=1,CPP=.003,LT0=0,ND=0,NF=0;const adapt=()=>{if(ND>150)CPP+=((performance.now()-LT0)/ND-CPP)*.2;const w=NF*CPP,g=w>BUD?Math.min(6,Math.ceil(w/BUD)):1;DS=g>DS?DS+1:g<DS?DS-1:DS};let LZF=null,LZL=[];const settle=p=>{if(!NC||!PS.length||!LZF)return;const s=PS[p.type];nctx.setTransform(p.cr*cd,p.sr*cd,-p.sr*cd,p.cr*cd,p.hx*cd,p.hy*cd);nctx.drawImage(s.c,-s.w/2,-s.h/2,s.w,s.h);rng(p);for(let j=ry0;j<=ry1;j++)for(let i=rx0;i<=rx1;i++){const q=j*GX+i;if(!LZF[q]){LZF[q]=1;LZL.push(q)}}};const byK=(p,q)=>p.k-q.k;
   const TD=24;
   function rng(p){const e=EXT[p.type]*cd+1,X=p.hx*cd,Y=p.hy*cd;rx0=Math.max(0,Math.floor((X-e)/TD));rx1=Math.min(GX-1,Math.floor((X+e)/TD));ry0=Math.max(0,Math.floor((Y-e)/TD));ry1=Math.min(GY-1,Math.floor((Y+e)/TD))}
@@ -1016,6 +1111,7 @@ document.querySelectorAll('.btn').forEach(b => b.addEventListener('click', funct
   }
   // sample the real heading's word positions -> targets for the component particles
   function layout(intro){
+    return;/* name is plain text now */
     if(!W||!H)return;
     const pr=panel.getBoundingClientRect(),ox=pr.left+panel.clientLeft,oy=pr.top+panel.clientTop,cs=getComputedStyle(h1),fs=parseFloat(cs.fontSize);
     const mc=document.createElement('canvas');mc.width=Math.ceil(W);mc.height=Math.ceil(H);const m=mc.getContext('2d',{willReadFrequently:true});
@@ -1134,12 +1230,12 @@ document.querySelectorAll('.btn').forEach(b => b.addEventListener('click', funct
     }
     ctx.globalAlpha=1;
     // safety net: if a weak device averages <~38fps for ~90 frames, drop canvas DPR cap to 1 (once)
-    if(ready&&CAP>1){fT+=Math.min(el,50);if(++fN>=90){const slow=fT/fN>26;fT=fN=0;if(slow){CAP=1;build()}}}
+    if(ready&&CAP>1.5){fT+=Math.min(el,50);if(++fN>=90){const slow=fT/fN>21;fT=fN=0;if(slow){CAP=1.5;build()}}}
   }
-  let ERR=0;
+  let ERR=0,NXT=0;
   function frame(ms){
     if(!running)return;
-    if(document.documentElement.classList.contains('gate-on')||ms-lastDraw<12){raf=requestAnimationFrame(frame);return}
+    if(document.documentElement.classList.contains('gate-on')||ms<NXT-1){raf=requestAnimationFrame(frame);return}NXT=ms-NXT>100?ms+16.4:NXT+16.4;
     try{frame0(ms);ERR=0}catch(e){
       if(++ERR<4){try{build();if(ready)layout(false)}catch(_){}}
       else{h1.classList.remove('pfx');running=false;return}
@@ -1593,7 +1689,7 @@ window.nsuPaint=function(t){store(t);paint(t)};paint(window.nsuGate||saved());
   init();
 })();
 </script>
-<script type="speculationrules">{"prefetch":[{"where":{"href_matches":["/","/index.html","/runner.html"]},"eagerness":"moderate"}],"prerender":[{"where":{"href_matches":["/infos.html","/nsu-grading.html","/nsu-code-of-conduct.html","/nsu.html","/moja.html","/project-rc-car.html"]},"eagerness":"moderate"}]}</script><script id="fast-nav">(function(){
+<script type="speculationrules">{"prefetch":[{"where":{"href_matches":["/","/index.html","/runner.html"]},"eagerness":"moderate"}],"prerender":[{"where":{"href_matches":["/infos.html","/nsu-grading.html","/nsu-code-of-conduct.html","/nsu.html","/moja.html","/project-rc-car.html"]},"eagerness":"conservative"}]}</script><script id="fast-nav">(function(){
 var D=document,L=location;
 /* a page prepared in advance may hold an older theme: match the saved one when it is shown */
 if(D.prerendering&&D.querySelector('script[src^="infos.js"]'))D.addEventListener('prerenderingchange',function(){var t='light';try{if(localStorage.getItem('nsu-theme')==='dark')t='dark'}catch(e){}var b=D.getElementById('themebtn');if(b&&D.documentElement.getAttribute('data-theme')!==t)b.click()},{once:true});
@@ -1606,7 +1702,7 @@ function get(u){return fetch(u,{credentials:'same-origin',priority:'low'}).then(
 function warm(u){var t=Date.now();if(!u||got[u]>t-300000)return;got[u]=t;get(u).then(function(h){var re=/(?:rel="stylesheet" href|script src)="([^":]+)"/g,m,a;while((m=re.exec(h))){a=new URL(m[1],u).href;if(!got[a]){got[a]=t;get(a).catch(function(){})}}}).catch(function(){delete got[u]})}
 function hint(e){var a=e.target.closest&&e.target.closest('a[href]');if(a)warm(page(a))}
 ['pointerover','touchstart','focusin'].forEach(function(n){D.addEventListener(n,hint,{passive:true,capture:true})});
-function all(){if(slow||D.hidden)return;[].forEach.call(D.querySelectorAll('a[href]'),function(a){warm(page(a))})}
+function all(){}
 function later(){setTimeout(function(){if(window.requestIdleCallback)requestIdleCallback(all,{timeout:2000});else all()},800)}
 function start(){if(D.readyState==='complete')later();else addEventListener('load',later,{once:true})}
 if(D.prerendering)D.addEventListener('prerenderingchange',start,{once:true});else start();

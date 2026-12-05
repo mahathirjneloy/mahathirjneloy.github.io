@@ -21,7 +21,7 @@
 <script src="updates-data.js"></script><script src="infos.js?v=btn1"></script>
 <button id="totop" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button><script>(function(){var b=document.getElementById("totop");if(!b)return;var p=false;function u(){p=false;b.classList.toggle("on",(window.scrollY||document.documentElement.scrollTop)>500)}addEventListener("scroll",function(){if(!p){p=true;requestAnimationFrame(u)}},{passive:true});u();b.addEventListener("click",function(){var r=false;window.scrollTo({top:0,behavior:r?"auto":"smooth"});b.blur()})})();</script>
 <script src="cursor.js?v=150623"></script>
-<script type="speculationrules">{"prefetch":[{"where":{"href_matches":["/","/index.html","/runner.html"]},"eagerness":"moderate"}],"prerender":[{"where":{"href_matches":["/infos.html","/nsu-grading.html","/nsu-code-of-conduct.html","/nsu.html","/moja.html"]},"eagerness":"moderate"}]}</script><script id="fast-nav">(function(){
+<script type="speculationrules">{"prefetch":[{"where":{"href_matches":["/","/index.html","/runner.html"]},"eagerness":"moderate"}],"prerender":[{"where":{"href_matches":["/infos.html","/nsu-grading.html","/nsu-code-of-conduct.html","/nsu.html","/moja.html"]},"eagerness":"conservative"}]}</script><script id="fast-nav">(function(){
 var D=document,L=location;
 /* a page prepared in advance may hold an older theme: match the saved one when it is shown */
 if(D.prerendering&&D.querySelector('script[src^="infos.js"]'))D.addEventListener('prerenderingchange',function(){var t='light';try{if(localStorage.getItem('nsu-theme')==='dark')t='dark'}catch(e){}var b=D.getElementById('themebtn');if(b&&D.documentElement.getAttribute('data-theme')!==t)b.click()},{once:true});
@@ -34,7 +34,7 @@ function get(u){return fetch(u,{credentials:'same-origin',priority:'low'}).then(
 function warm(u){var t=Date.now();if(!u||got[u]>t-300000)return;got[u]=t;get(u).then(function(h){var re=/(?:rel="stylesheet" href|script src)="([^":]+)"/g,m,a;while((m=re.exec(h))){a=new URL(m[1],u).href;if(!got[a]){got[a]=t;get(a).catch(function(){})}}}).catch(function(){delete got[u]})}
 function hint(e){var a=e.target.closest&&e.target.closest('a[href]');if(a)warm(page(a))}
 ['pointerover','touchstart','focusin'].forEach(function(n){D.addEventListener(n,hint,{passive:true,capture:true})});
-function all(){if(slow||D.hidden)return;[].forEach.call(D.querySelectorAll('a[href]'),function(a){warm(page(a))})}
+function all(){}
 function later(){setTimeout(function(){if(window.requestIdleCallback)requestIdleCallback(all,{timeout:2000});else all()},800)}
 function start(){if(D.readyState==='complete')later();else addEventListener('load',later,{once:true})}
 if(D.prerendering)D.addEventListener('prerenderingchange',start,{once:true});else start();
