@@ -57,7 +57,7 @@
   ];
   const UPGRADES = [
     { id: 'r', n: 'Quick Recharge', costs: [150, 300, 600, 1000, 1600], vals: [0.55, 0.46, 0.38, 0.31, 0.25, 0.20], fmt: v => v.toFixed(2) + 's cd', desc: 'Faster 2x boost cooldown' },
-    { id: 'm', n: 'Cell Magnet', costs: [150, 300, 600, 1000, 1600], vals: [90, 110, 130, 155, 185, 220], fmt: v => v + 'px', desc: 'Wider cell pull radius' },
+    { id: 'm', n: 'Collector Reach', costs: [150, 300, 600, 1000, 1600], vals: [0, 3, 6, 9, 12, 16], fmt: v => v ? '+' + v + 'px' : 'Base', desc: 'Wider scoop for cells and shields (no pulling)' },
     { id: 's', n: 'Shield Cells', costs: [150, 300, 600, 1000, 1600], vals: [1, 1, 1, 2, 2, 3], fmt: (v, lv) => v + 'ch · +' + (lv * 4) + '%', desc: 'Extra hits + more batteries' },
     { id: 'c', n: 'Combo Guard', costs: [150, 300, 600, 1000, 1600], vals: [0, 20, 40, 60, 80, 100], fmt: v => v + '% kept', desc: 'Keep streak after shield hit' },
     { id: 'l', n: 'Overcharge Cells', costs: [150, 300, 600, 1000, 1600], vals: [0, 5, 10, 15, 20, 25], fmt: v => v + '% 2x', desc: 'Chance cells count double' }

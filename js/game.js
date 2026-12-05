@@ -423,12 +423,28 @@
     return arrFrontMin >= maxNeed && rightMost < clearBefore;
   }
 
+  /* MJ-PICKUP-V2 */
+  // Lays energy cells along the robot's REAL jump path (from the physics table), so a normal
+  // jump over the hazard collects them. Apex of the arc is centred on `mid`.
+  function arcCoins(mid, lut, count, minCenterH, skipMid) {
+    const STEP = CONFIG.world.STEP;
+    let ai = 0;
+    for (let i = 1; i < lut.length; i++) if (lut[i].y < lut[ai].y) ai = i;
+    const stepT = Math.max(1.5, 34 / Math.max(sp, 1)), half = (count - 1) / 2;
+    for (let k = 0; k < count; k++) {
+      if (skipMid && k === half) continue;
+      const j = Math.max(0, Math.min(lut.length - 1, ai + Math.round((k - half) * stepT / STEP)));
+      const cy = lut[j].y - 22;                              // robot body centre at that moment of the jump
+      if (G - cy < minCenterH) continue;                     // would sit inside the hazard
+      en.push({ x: mid + (k - half) * stepT * sp, y: cy, px: 0, rx: 0, m: 0, dead: false });
+    }
+  }
+
   function addFairPickups(list, plan, d, pitsSpawned) {
     if (plan.kind === 'pit' && pitsSpawned.length) {
       for (const gp of pitsSpawned) {
         if (rng() < 0.75) {
-          const mid = gp.wx - scroll + gp.w * 0.5, hArc = Math.min(78, PHYSICS.JUMP_PEAK * 0.66), halfSpan = Math.min(gp.w * 0.58, 90), stepC = halfSpan * 0.5;
-          for (let i = -2; i <= 2; i++) en.push({ x: mid + i * stepC, y: G - 22 - hArc * (1 - (i * i) / 9), px: 0, rx: 0, m: 0, dead: false });
+          arcCoins(gp.wx - scroll + gp.w * 0.5, PHYSICS.JUMP_LUT, 5, 0, false);
         }
       }
       lastSpawnMeta = { kind: 'pit', maxVx: 0, last: { x: pitsSpawned[pitsSpawned.length - 1].wx - scroll, w: pitsSpawned[pitsSpawned.length - 1].w } };
@@ -445,13 +461,13 @@
     } else if (plan.maxVx === 0) {
       const l = list[list.length - 1], mid = (list[0].x + l.x + l.w) * 0.5;
       const maxH = list.reduce((m, q) => Math.max(m, q.h), 0);
-      if (rng() < 0.62) {
-        const hArc = Math.min(92, maxH + 36), halfSpan = Math.min(80, (l.x + l.w - list[0].x) * 0.5 + 28), stepC = halfSpan * 0.5;
-        for (let i = -2; i <= 2; i++) en.push({ x: mid + i * stepC, y: G - 22 - hArc * (1 - (i * i) / 9), px: 0, rx: 0, m: 0, dead: false });
-      }
+      const coinsOn = rng() < 0.62;
       const maxSh = ui.maxShieldCharges(), shProb = 0.16 + ui.batteryBonusChance();
-      if (d >= 2 && (p.shield | 0) < maxSh && !pk.length && rng() < shProb) {
-        pk.push({ x: mid - 10, y: G - maxH - 44, w: 20, h: 30, px: 0, rx: 0, dead: false });
+      const wantPk = d >= 2 && (p.shield | 0) < maxSh && !pk.length && rng() < shProb;
+      if (coinsOn) arcCoins(mid, PHYSICS.JUMP_LUT, 5, maxH + 16, wantPk);
+      if (wantPk) {
+        // sits on the robot's real jump arc, just under the apex, so a normal jump touches it
+        pk.push({ x: mid - 10, y: Math.min(G - maxH - 44, G - PHYSICS.JUMP_PEAK - 27), w: 20, h: 30, px: 0, rx: 0, dead: false });
       }
     }
     if (plan.maxVx === 0 && lastSpawnMeta && lastSpawnMeta.maxVx === 0 && lastSpawnMeta.kind !== 'aerial' && lastSpawnMeta.kind !== 'pit') {
@@ -996,25 +1012,30 @@
     for (let i = 0; i < pk.length; i++) pk[i].x -= mv * dt;
     for (let i = 0; i < en.length; i++) en[i].x -= mv * dt;
 
-    // Coins (Energy cells) magnet + pickup
-    const ty = p.y - 26, mRad = ui.magnetRad(), mSq = mRad * mRad;
+    // Energy cells: fixed in the world, scroll with the ground, collected only by touching the robot.
+    // (No magnet / no pulling. The Collector Reach upgrade only makes the scoop wider.)
+    /* MJ-PICKUP-V2 */
+    const reach = ui.magnetRad(), pGy = hy(PX);
+    const fy0 = prevY + pGy, fy1 = p.y + pGy;                // robot feet height (before / after this step)
+    const bL = PX - 12 - reach, bR = PX + 12 + reach;
+    const bT = Math.min(fy0, fy1) - 42 - reach, bB = Math.max(fy0, fy1) + 2 + reach;
+    const travel = mv * dt, CELL_R = 11;
     for (let i = 0; i < en.length; i++) {
       const s = en[i];
-      let dx = PX - s.x, dy = ty - s.y;
-      if (!s.m && dx * dx + dy * dy < mSq) s.m = 1;
-      if (!s.m) continue;
-      s.m += dt; const k = Math.min(1, (0.12 + s.m * 0.02) * dt); s.x += dx * k; s.y += dy * k;
-      dx = PX - s.x; dy = ty - s.y;
-      if (dx * dx + dy * dy < 676) {
+      const wy = s.y + hy(s.x);                              // same height the renderer draws it at
+      // swept test: the cell travelled `travel` px leftwards this step, so it can never skip through the robot
+      const nx = Math.max(bL, Math.min(s.x, bR + travel)), ny = Math.max(bT, Math.min(wy, bB));
+      const ddx = s.x - nx, ddy = wy - ny;
+      if (ddx * ddx + ddy * ddy < CELL_R * CELL_R) {
         s.dead = true; const dbl = Math.random() < ui.luckyCoinChance() ? 2 : 1;
         sparks += dbl; ui.addCoins(dbl); happyEyeT = 20;
         if (coinFlushT <= 0) coinFlushT = 120;
-        pops.push({ x: PX + 14, y: s.y + hy(PX), l: 0, t: dbl > 1 ? '+2' + (mult > 1 ? ' \u00d7' + mult : '') : (mult > 1 ? '+1 \u00d7' + mult : '+1'), col: dbl > 1 ? '#34f5a8' : mult >= 3 ? '#fff3a0' : '#ffd166' });
+        pops.push({ x: PX + 14, y: s.y + hy(PX), l: 0, t: dbl > 1 ? '+2' + (mult > 1 ? ' ×' + mult : '') : (mult > 1 ? '+1 ×' + mult : '+1'), col: dbl > 1 ? '#34f5a8' : mult >= 3 ? '#fff3a0' : '#ffd166' });
         emit(PX + 6, s.y, Math.min(16, 5 + mult * 3), { v: 3.5 + mult, vx: -sp * 0.15, vy: -1.2, m: 16 + mult * 3, s: 2.2, c: ['#fffbeb', '#ffd166', '#34f5a8'], sh: 'spark', g: 0.05 });
         AUDIO.sfx.coin(mult);
       }
     }
-    compactInPlace(en, s => !s.dead && (s.m || s.x > -10));
+    compactInPlace(en, s => !s.dead && s.x > -30);
 
     // Swept Collision checks
     for (let i = 0; i < ob.length; i++) {
@@ -1041,14 +1062,12 @@
       }
     }
 
-    // Shield Battery Pickups
+    // Shield Battery Pickups (no pulling; touch the battery to take it)
     const maxSh = ui.maxShieldCharges();
     for (let i = 0; i < pk.length; i++) {
       const o = pk[i];
-      const dx = PX - o.x - 10, dy = p.y - 24 - o.y - 15;
-      if (dx * dx + dy * dy < mSq) { const k = Math.min(1, 0.35 * dt); o.x += dx * k; o.y += dy * k; }
-      const L = PX - 11, Rr = PX + 11, T = p.y - 41, B = p.y - 2;
-      if (L < o.x + o.w + 4 && Rr > o.x - 4 && T < o.y + o.h + 4 && B > o.y - 4) {
+      const oy = o.y + hy(o.x + 10);                         // same height the renderer draws it at
+      if (bL < o.x + o.w + travel + 4 && bR > o.x - 4 && bT < oy + o.h + 4 && bB > oy - 4) {
         o.dead = true; p.shield = Math.min(maxSh, (p.shield | 0) + 1); dist += 300; happyEyeT = 24;
         emit(o.x + 10, o.y + 15, 16, { v: 8, m: 30, s: 2.4, c: A(1, 70), sh: 'spark' });
         AUDIO.sfx.pick();
