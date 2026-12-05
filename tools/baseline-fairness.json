@@ -1,0 +1,2082 @@
+[
+  {
+    "id": "res",
+    "class": "SINGLE",
+    "speed": 1,
+    "firstWinMs": 467,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 77,
+    "pass": true
+  },
+  {
+    "id": "res",
+    "class": "SINGLE",
+    "speed": 1.25,
+    "firstWinMs": 483,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 77,
+    "pass": true
+  },
+  {
+    "id": "res",
+    "class": "SINGLE",
+    "speed": 1.5,
+    "firstWinMs": 492,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 77,
+    "pass": true
+  },
+  {
+    "id": "res",
+    "class": "SINGLE",
+    "speed": 1.75,
+    "firstWinMs": 500,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 77,
+    "pass": true
+  },
+  {
+    "id": "res",
+    "class": "SINGLE",
+    "speed": 2,
+    "firstWinMs": 508,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 77,
+    "pass": true
+  },
+  {
+    "id": "res",
+    "class": "SINGLE",
+    "speed": 2.25,
+    "firstWinMs": 508,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 77,
+    "pass": true
+  },
+  {
+    "id": "res",
+    "class": "SINGLE",
+    "speed": 2.5,
+    "firstWinMs": 517,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 77,
+    "pass": true
+  },
+  {
+    "id": "res",
+    "class": "SINGLE",
+    "speed": 2.75,
+    "firstWinMs": 458,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 77,
+    "pass": true
+  },
+  {
+    "id": "res",
+    "class": "SINGLE",
+    "speed": 3,
+    "firstWinMs": 417,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 77,
+    "pass": true
+  },
+  {
+    "id": "res",
+    "class": "SINGLE",
+    "speed": 3.25,
+    "firstWinMs": 383,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 77,
+    "pass": true
+  },
+  {
+    "id": "res",
+    "class": "SINGLE",
+    "speed": 3.5,
+    "firstWinMs": 350,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 77,
+    "pass": true
+  },
+  {
+    "id": "res",
+    "class": "SINGLE",
+    "speed": 3.75,
+    "firstWinMs": 325,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 77,
+    "pass": true
+  },
+  {
+    "id": "res",
+    "class": "SINGLE",
+    "speed": 4,
+    "firstWinMs": 300,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 77,
+    "pass": true
+  },
+  {
+    "id": "cap",
+    "class": "SINGLE",
+    "speed": 1,
+    "firstWinMs": 450,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 83,
+    "pass": true
+  },
+  {
+    "id": "cap",
+    "class": "SINGLE",
+    "speed": 1.25,
+    "firstWinMs": 475,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 83,
+    "pass": true
+  },
+  {
+    "id": "cap",
+    "class": "SINGLE",
+    "speed": 1.5,
+    "firstWinMs": 483,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 83,
+    "pass": true
+  },
+  {
+    "id": "cap",
+    "class": "SINGLE",
+    "speed": 1.75,
+    "firstWinMs": 500,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 83,
+    "pass": true
+  },
+  {
+    "id": "cap",
+    "class": "SINGLE",
+    "speed": 2,
+    "firstWinMs": 508,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 83,
+    "pass": true
+  },
+  {
+    "id": "cap",
+    "class": "SINGLE",
+    "speed": 2.25,
+    "firstWinMs": 508,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 83,
+    "pass": true
+  },
+  {
+    "id": "cap",
+    "class": "SINGLE",
+    "speed": 2.5,
+    "firstWinMs": 517,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 83,
+    "pass": true
+  },
+  {
+    "id": "cap",
+    "class": "SINGLE",
+    "speed": 2.75,
+    "firstWinMs": 467,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 83,
+    "pass": true
+  },
+  {
+    "id": "cap",
+    "class": "SINGLE",
+    "speed": 3,
+    "firstWinMs": 425,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 83,
+    "pass": true
+  },
+  {
+    "id": "cap",
+    "class": "SINGLE",
+    "speed": 3.25,
+    "firstWinMs": 392,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 83,
+    "pass": true
+  },
+  {
+    "id": "cap",
+    "class": "SINGLE",
+    "speed": 3.5,
+    "firstWinMs": 358,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 83,
+    "pass": true
+  },
+  {
+    "id": "cap",
+    "class": "SINGLE",
+    "speed": 3.75,
+    "firstWinMs": 333,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 83,
+    "pass": true
+  },
+  {
+    "id": "cap",
+    "class": "SINGLE",
+    "speed": 4,
+    "firstWinMs": 308,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 83,
+    "pass": true
+  },
+  {
+    "id": "ind",
+    "class": "SINGLE",
+    "speed": 1,
+    "firstWinMs": 450,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 89,
+    "pass": true
+  },
+  {
+    "id": "ind",
+    "class": "SINGLE",
+    "speed": 1.25,
+    "firstWinMs": 475,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 89,
+    "pass": true
+  },
+  {
+    "id": "ind",
+    "class": "SINGLE",
+    "speed": 1.5,
+    "firstWinMs": 492,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 89,
+    "pass": true
+  },
+  {
+    "id": "ind",
+    "class": "SINGLE",
+    "speed": 1.75,
+    "firstWinMs": 500,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 89,
+    "pass": true
+  },
+  {
+    "id": "ind",
+    "class": "SINGLE",
+    "speed": 2,
+    "firstWinMs": 517,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 89,
+    "pass": true
+  },
+  {
+    "id": "ind",
+    "class": "SINGLE",
+    "speed": 2.25,
+    "firstWinMs": 517,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 89,
+    "pass": true
+  },
+  {
+    "id": "ind",
+    "class": "SINGLE",
+    "speed": 2.5,
+    "firstWinMs": 525,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 89,
+    "pass": true
+  },
+  {
+    "id": "ind",
+    "class": "SINGLE",
+    "speed": 2.75,
+    "firstWinMs": 475,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 89,
+    "pass": true
+  },
+  {
+    "id": "ind",
+    "class": "SINGLE",
+    "speed": 3,
+    "firstWinMs": 433,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 89,
+    "pass": true
+  },
+  {
+    "id": "ind",
+    "class": "SINGLE",
+    "speed": 3.25,
+    "firstWinMs": 400,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 89,
+    "pass": true
+  },
+  {
+    "id": "ind",
+    "class": "SINGLE",
+    "speed": 3.5,
+    "firstWinMs": 367,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 89,
+    "pass": true
+  },
+  {
+    "id": "ind",
+    "class": "SINGLE",
+    "speed": 3.75,
+    "firstWinMs": 342,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 89,
+    "pass": true
+  },
+  {
+    "id": "ind",
+    "class": "SINGLE",
+    "speed": 4,
+    "firstWinMs": 317,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 89,
+    "pass": true
+  },
+  {
+    "id": "ic",
+    "class": "SINGLE",
+    "speed": 1,
+    "firstWinMs": 367,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 99,
+    "pass": true
+  },
+  {
+    "id": "ic",
+    "class": "SINGLE",
+    "speed": 1.25,
+    "firstWinMs": 417,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 99,
+    "pass": true
+  },
+  {
+    "id": "ic",
+    "class": "SINGLE",
+    "speed": 1.5,
+    "firstWinMs": 450,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 99,
+    "pass": true
+  },
+  {
+    "id": "ic",
+    "class": "SINGLE",
+    "speed": 1.75,
+    "firstWinMs": 467,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 99,
+    "pass": true
+  },
+  {
+    "id": "ic",
+    "class": "SINGLE",
+    "speed": 2,
+    "firstWinMs": 483,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 99,
+    "pass": true
+  },
+  {
+    "id": "ic",
+    "class": "SINGLE",
+    "speed": 2.25,
+    "firstWinMs": 500,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 99,
+    "pass": true
+  },
+  {
+    "id": "ic",
+    "class": "SINGLE",
+    "speed": 2.5,
+    "firstWinMs": 508,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 99,
+    "pass": true
+  },
+  {
+    "id": "ic",
+    "class": "SINGLE",
+    "speed": 2.75,
+    "firstWinMs": 492,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 99,
+    "pass": true
+  },
+  {
+    "id": "ic",
+    "class": "SINGLE",
+    "speed": 3,
+    "firstWinMs": 450,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 99,
+    "pass": true
+  },
+  {
+    "id": "ic",
+    "class": "SINGLE",
+    "speed": 3.25,
+    "firstWinMs": 417,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 99,
+    "pass": true
+  },
+  {
+    "id": "ic",
+    "class": "SINGLE",
+    "speed": 3.5,
+    "firstWinMs": 383,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 99,
+    "pass": true
+  },
+  {
+    "id": "ic",
+    "class": "SINGLE",
+    "speed": 3.75,
+    "firstWinMs": 358,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 99,
+    "pass": true
+  },
+  {
+    "id": "ic",
+    "class": "SINGLE",
+    "speed": 4,
+    "firstWinMs": 333,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 99,
+    "pass": true
+  },
+  {
+    "id": "tr",
+    "class": "SINGLE",
+    "speed": 1,
+    "firstWinMs": 367,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 59,
+    "pass": true
+  },
+  {
+    "id": "tr",
+    "class": "SINGLE",
+    "speed": 1.25,
+    "firstWinMs": 383,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 59,
+    "pass": true
+  },
+  {
+    "id": "tr",
+    "class": "SINGLE",
+    "speed": 1.5,
+    "firstWinMs": 400,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 59,
+    "pass": true
+  },
+  {
+    "id": "tr",
+    "class": "SINGLE",
+    "speed": 1.75,
+    "firstWinMs": 408,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 59,
+    "pass": true
+  },
+  {
+    "id": "tr",
+    "class": "SINGLE",
+    "speed": 2,
+    "firstWinMs": 425,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 59,
+    "pass": true
+  },
+  {
+    "id": "tr",
+    "class": "SINGLE",
+    "speed": 2.25,
+    "firstWinMs": 425,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 59,
+    "pass": true
+  },
+  {
+    "id": "tr",
+    "class": "SINGLE",
+    "speed": 2.5,
+    "firstWinMs": 433,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 59,
+    "pass": true
+  },
+  {
+    "id": "tr",
+    "class": "SINGLE",
+    "speed": 2.75,
+    "firstWinMs": 425,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 59,
+    "pass": true
+  },
+  {
+    "id": "tr",
+    "class": "SINGLE",
+    "speed": 3,
+    "firstWinMs": 383,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 59,
+    "pass": true
+  },
+  {
+    "id": "tr",
+    "class": "SINGLE",
+    "speed": 3.25,
+    "firstWinMs": 350,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 59,
+    "pass": true
+  },
+  {
+    "id": "tr",
+    "class": "SINGLE",
+    "speed": 3.5,
+    "firstWinMs": 317,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 59,
+    "pass": true
+  },
+  {
+    "id": "tr",
+    "class": "SINGLE",
+    "speed": 3.75,
+    "firstWinMs": 292,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 59,
+    "pass": true
+  },
+  {
+    "id": "tr",
+    "class": "SINGLE",
+    "speed": 4,
+    "firstWinMs": 267,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 59,
+    "pass": true
+  },
+  {
+    "id": "rover",
+    "class": "SINGLE",
+    "speed": 1,
+    "firstWinMs": 508,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 97,
+    "pass": true
+  },
+  {
+    "id": "rover",
+    "class": "SINGLE",
+    "speed": 1.25,
+    "firstWinMs": 517,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 97,
+    "pass": true
+  },
+  {
+    "id": "rover",
+    "class": "SINGLE",
+    "speed": 1.5,
+    "firstWinMs": 533,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 97,
+    "pass": true
+  },
+  {
+    "id": "rover",
+    "class": "SINGLE",
+    "speed": 1.75,
+    "firstWinMs": 533,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 97,
+    "pass": true
+  },
+  {
+    "id": "rover",
+    "class": "SINGLE",
+    "speed": 2,
+    "firstWinMs": 550,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 97,
+    "pass": true
+  },
+  {
+    "id": "rover",
+    "class": "SINGLE",
+    "speed": 2.25,
+    "firstWinMs": 492,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 97,
+    "pass": true
+  },
+  {
+    "id": "rover",
+    "class": "SINGLE",
+    "speed": 2.5,
+    "firstWinMs": 450,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 97,
+    "pass": true
+  },
+  {
+    "id": "rover",
+    "class": "SINGLE",
+    "speed": 2.75,
+    "firstWinMs": 417,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 97,
+    "pass": true
+  },
+  {
+    "id": "rover",
+    "class": "SINGLE",
+    "speed": 3,
+    "firstWinMs": 383,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 97,
+    "pass": true
+  },
+  {
+    "id": "rover",
+    "class": "SINGLE",
+    "speed": 3.25,
+    "firstWinMs": 358,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 97,
+    "pass": true
+  },
+  {
+    "id": "rover",
+    "class": "SINGLE",
+    "speed": 3.5,
+    "firstWinMs": 333,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 97,
+    "pass": true
+  },
+  {
+    "id": "rover",
+    "class": "SINGLE",
+    "speed": 3.75,
+    "firstWinMs": 308,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 97,
+    "pass": true
+  },
+  {
+    "id": "rover",
+    "class": "SINGLE",
+    "speed": 4,
+    "firstWinMs": 292,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 97,
+    "pass": true
+  },
+  {
+    "id": "laser",
+    "class": "SINGLE",
+    "speed": 1,
+    "firstWinMs": 283,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 83,
+    "pass": true
+  },
+  {
+    "id": "laser",
+    "class": "SINGLE",
+    "speed": 1.25,
+    "firstWinMs": 333,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 83,
+    "pass": true
+  },
+  {
+    "id": "laser",
+    "class": "SINGLE",
+    "speed": 1.5,
+    "firstWinMs": 375,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 83,
+    "pass": true
+  },
+  {
+    "id": "laser",
+    "class": "SINGLE",
+    "speed": 1.75,
+    "firstWinMs": 400,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 83,
+    "pass": true
+  },
+  {
+    "id": "laser",
+    "class": "SINGLE",
+    "speed": 2,
+    "firstWinMs": 425,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 83,
+    "pass": true
+  },
+  {
+    "id": "laser",
+    "class": "SINGLE",
+    "speed": 2.25,
+    "firstWinMs": 433,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 83,
+    "pass": true
+  },
+  {
+    "id": "laser",
+    "class": "SINGLE",
+    "speed": 2.5,
+    "firstWinMs": 450,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 83,
+    "pass": true
+  },
+  {
+    "id": "laser",
+    "class": "SINGLE",
+    "speed": 2.75,
+    "firstWinMs": 450,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 83,
+    "pass": true
+  },
+  {
+    "id": "laser",
+    "class": "SINGLE",
+    "speed": 3,
+    "firstWinMs": 425,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 83,
+    "pass": true
+  },
+  {
+    "id": "laser",
+    "class": "SINGLE",
+    "speed": 3.25,
+    "firstWinMs": 392,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 83,
+    "pass": true
+  },
+  {
+    "id": "laser",
+    "class": "SINGLE",
+    "speed": 3.5,
+    "firstWinMs": 358,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 83,
+    "pass": true
+  },
+  {
+    "id": "laser",
+    "class": "SINGLE",
+    "speed": 3.75,
+    "firstWinMs": 333,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 83,
+    "pass": true
+  },
+  {
+    "id": "laser",
+    "class": "SINGLE",
+    "speed": 4,
+    "firstWinMs": 308,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 83,
+    "pass": true
+  },
+  {
+    "id": "drone",
+    "class": "DUCK (REMOVED IN OVERHAUL)",
+    "speed": 1,
+    "firstWinMs": 999,
+    "secondWinMs": 999,
+    "aboveTicks": 99,
+    "marginPx": 99,
+    "pass": false
+  },
+  {
+    "id": "drone",
+    "class": "DUCK (REMOVED IN OVERHAUL)",
+    "speed": 1.25,
+    "firstWinMs": 999,
+    "secondWinMs": 999,
+    "aboveTicks": 99,
+    "marginPx": 99,
+    "pass": false
+  },
+  {
+    "id": "drone",
+    "class": "DUCK (REMOVED IN OVERHAUL)",
+    "speed": 1.5,
+    "firstWinMs": 999,
+    "secondWinMs": 999,
+    "aboveTicks": 99,
+    "marginPx": 99,
+    "pass": false
+  },
+  {
+    "id": "drone",
+    "class": "DUCK (REMOVED IN OVERHAUL)",
+    "speed": 1.75,
+    "firstWinMs": 999,
+    "secondWinMs": 999,
+    "aboveTicks": 99,
+    "marginPx": 99,
+    "pass": false
+  },
+  {
+    "id": "drone",
+    "class": "DUCK (REMOVED IN OVERHAUL)",
+    "speed": 2,
+    "firstWinMs": 999,
+    "secondWinMs": 999,
+    "aboveTicks": 99,
+    "marginPx": 99,
+    "pass": false
+  },
+  {
+    "id": "drone",
+    "class": "DUCK (REMOVED IN OVERHAUL)",
+    "speed": 2.25,
+    "firstWinMs": 999,
+    "secondWinMs": 999,
+    "aboveTicks": 99,
+    "marginPx": 99,
+    "pass": false
+  },
+  {
+    "id": "drone",
+    "class": "DUCK (REMOVED IN OVERHAUL)",
+    "speed": 2.5,
+    "firstWinMs": 999,
+    "secondWinMs": 999,
+    "aboveTicks": 99,
+    "marginPx": 99,
+    "pass": false
+  },
+  {
+    "id": "drone",
+    "class": "DUCK (REMOVED IN OVERHAUL)",
+    "speed": 2.75,
+    "firstWinMs": 999,
+    "secondWinMs": 999,
+    "aboveTicks": 99,
+    "marginPx": 99,
+    "pass": false
+  },
+  {
+    "id": "drone",
+    "class": "DUCK (REMOVED IN OVERHAUL)",
+    "speed": 3,
+    "firstWinMs": 999,
+    "secondWinMs": 999,
+    "aboveTicks": 99,
+    "marginPx": 99,
+    "pass": false
+  },
+  {
+    "id": "drone",
+    "class": "DUCK (REMOVED IN OVERHAUL)",
+    "speed": 3.25,
+    "firstWinMs": 999,
+    "secondWinMs": 999,
+    "aboveTicks": 99,
+    "marginPx": 99,
+    "pass": false
+  },
+  {
+    "id": "drone",
+    "class": "DUCK (REMOVED IN OVERHAUL)",
+    "speed": 3.5,
+    "firstWinMs": 999,
+    "secondWinMs": 999,
+    "aboveTicks": 99,
+    "marginPx": 99,
+    "pass": false
+  },
+  {
+    "id": "drone",
+    "class": "DUCK (REMOVED IN OVERHAUL)",
+    "speed": 3.75,
+    "firstWinMs": 999,
+    "secondWinMs": 999,
+    "aboveTicks": 99,
+    "marginPx": 99,
+    "pass": false
+  },
+  {
+    "id": "drone",
+    "class": "DUCK (REMOVED IN OVERHAUL)",
+    "speed": 4,
+    "firstWinMs": 999,
+    "secondWinMs": 999,
+    "aboveTicks": 99,
+    "marginPx": 99,
+    "pass": false
+  },
+  {
+    "id": "dronehi",
+    "class": "AERIAL",
+    "speed": 1,
+    "firstWinMs": 999,
+    "secondWinMs": 999,
+    "aboveTicks": 99,
+    "marginPx": 99,
+    "pass": true
+  },
+  {
+    "id": "dronehi",
+    "class": "AERIAL",
+    "speed": 1.25,
+    "firstWinMs": 999,
+    "secondWinMs": 999,
+    "aboveTicks": 99,
+    "marginPx": 99,
+    "pass": true
+  },
+  {
+    "id": "dronehi",
+    "class": "AERIAL",
+    "speed": 1.5,
+    "firstWinMs": 999,
+    "secondWinMs": 999,
+    "aboveTicks": 99,
+    "marginPx": 99,
+    "pass": true
+  },
+  {
+    "id": "dronehi",
+    "class": "AERIAL",
+    "speed": 1.75,
+    "firstWinMs": 999,
+    "secondWinMs": 999,
+    "aboveTicks": 99,
+    "marginPx": 99,
+    "pass": true
+  },
+  {
+    "id": "dronehi",
+    "class": "AERIAL",
+    "speed": 2,
+    "firstWinMs": 999,
+    "secondWinMs": 999,
+    "aboveTicks": 99,
+    "marginPx": 99,
+    "pass": true
+  },
+  {
+    "id": "dronehi",
+    "class": "AERIAL",
+    "speed": 2.25,
+    "firstWinMs": 999,
+    "secondWinMs": 999,
+    "aboveTicks": 99,
+    "marginPx": 99,
+    "pass": true
+  },
+  {
+    "id": "dronehi",
+    "class": "AERIAL",
+    "speed": 2.5,
+    "firstWinMs": 999,
+    "secondWinMs": 999,
+    "aboveTicks": 99,
+    "marginPx": 99,
+    "pass": true
+  },
+  {
+    "id": "dronehi",
+    "class": "AERIAL",
+    "speed": 2.75,
+    "firstWinMs": 999,
+    "secondWinMs": 999,
+    "aboveTicks": 99,
+    "marginPx": 99,
+    "pass": true
+  },
+  {
+    "id": "dronehi",
+    "class": "AERIAL",
+    "speed": 3,
+    "firstWinMs": 999,
+    "secondWinMs": 999,
+    "aboveTicks": 99,
+    "marginPx": 99,
+    "pass": true
+  },
+  {
+    "id": "dronehi",
+    "class": "AERIAL",
+    "speed": 3.25,
+    "firstWinMs": 999,
+    "secondWinMs": 999,
+    "aboveTicks": 99,
+    "marginPx": 99,
+    "pass": true
+  },
+  {
+    "id": "dronehi",
+    "class": "AERIAL",
+    "speed": 3.5,
+    "firstWinMs": 999,
+    "secondWinMs": 999,
+    "aboveTicks": 99,
+    "marginPx": 99,
+    "pass": true
+  },
+  {
+    "id": "dronehi",
+    "class": "AERIAL",
+    "speed": 3.75,
+    "firstWinMs": 999,
+    "secondWinMs": 999,
+    "aboveTicks": 99,
+    "marginPx": 99,
+    "pass": true
+  },
+  {
+    "id": "dronehi",
+    "class": "AERIAL",
+    "speed": 4,
+    "firstWinMs": 999,
+    "secondWinMs": 999,
+    "aboveTicks": 99,
+    "marginPx": 99,
+    "pass": true
+  },
+  {
+    "id": "led",
+    "class": "SINGLE",
+    "speed": 1,
+    "firstWinMs": 458,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 81,
+    "pass": true
+  },
+  {
+    "id": "led",
+    "class": "SINGLE",
+    "speed": 1.25,
+    "firstWinMs": 475,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 81,
+    "pass": true
+  },
+  {
+    "id": "led",
+    "class": "SINGLE",
+    "speed": 1.5,
+    "firstWinMs": 492,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 81,
+    "pass": true
+  },
+  {
+    "id": "led",
+    "class": "SINGLE",
+    "speed": 1.75,
+    "firstWinMs": 500,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 81,
+    "pass": true
+  },
+  {
+    "id": "led",
+    "class": "SINGLE",
+    "speed": 2,
+    "firstWinMs": 508,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 81,
+    "pass": true
+  },
+  {
+    "id": "led",
+    "class": "SINGLE",
+    "speed": 2.25,
+    "firstWinMs": 517,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 81,
+    "pass": true
+  },
+  {
+    "id": "led",
+    "class": "SINGLE",
+    "speed": 2.5,
+    "firstWinMs": 517,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 81,
+    "pass": true
+  },
+  {
+    "id": "led",
+    "class": "SINGLE",
+    "speed": 2.75,
+    "firstWinMs": 467,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 81,
+    "pass": true
+  },
+  {
+    "id": "led",
+    "class": "SINGLE",
+    "speed": 3,
+    "firstWinMs": 425,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 81,
+    "pass": true
+  },
+  {
+    "id": "led",
+    "class": "SINGLE",
+    "speed": 3.25,
+    "firstWinMs": 392,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 81,
+    "pass": true
+  },
+  {
+    "id": "led",
+    "class": "SINGLE",
+    "speed": 3.5,
+    "firstWinMs": 358,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 81,
+    "pass": true
+  },
+  {
+    "id": "led",
+    "class": "SINGLE",
+    "speed": 3.75,
+    "firstWinMs": 333,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 81,
+    "pass": true
+  },
+  {
+    "id": "led",
+    "class": "SINGLE",
+    "speed": 4,
+    "firstWinMs": 308,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 81,
+    "pass": true
+  },
+  {
+    "id": "pins",
+    "class": "SINGLE",
+    "speed": 1,
+    "firstWinMs": 442,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 105,
+    "pass": true
+  },
+  {
+    "id": "pins",
+    "class": "SINGLE",
+    "speed": 1.25,
+    "firstWinMs": 475,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 105,
+    "pass": true
+  },
+  {
+    "id": "pins",
+    "class": "SINGLE",
+    "speed": 1.5,
+    "firstWinMs": 500,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 105,
+    "pass": true
+  },
+  {
+    "id": "pins",
+    "class": "SINGLE",
+    "speed": 1.75,
+    "firstWinMs": 517,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 105,
+    "pass": true
+  },
+  {
+    "id": "pins",
+    "class": "SINGLE",
+    "speed": 2,
+    "firstWinMs": 533,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 105,
+    "pass": true
+  },
+  {
+    "id": "pins",
+    "class": "SINGLE",
+    "speed": 2.25,
+    "firstWinMs": 542,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 105,
+    "pass": true
+  },
+  {
+    "id": "pins",
+    "class": "SINGLE",
+    "speed": 2.5,
+    "firstWinMs": 550,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 105,
+    "pass": true
+  },
+  {
+    "id": "pins",
+    "class": "SINGLE",
+    "speed": 2.75,
+    "firstWinMs": 500,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 105,
+    "pass": true
+  },
+  {
+    "id": "pins",
+    "class": "SINGLE",
+    "speed": 3,
+    "firstWinMs": 458,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 105,
+    "pass": true
+  },
+  {
+    "id": "pins",
+    "class": "SINGLE",
+    "speed": 3.25,
+    "firstWinMs": 425,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 105,
+    "pass": true
+  },
+  {
+    "id": "pins",
+    "class": "SINGLE",
+    "speed": 3.5,
+    "firstWinMs": 392,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 105,
+    "pass": true
+  },
+  {
+    "id": "pins",
+    "class": "SINGLE",
+    "speed": 3.75,
+    "firstWinMs": 367,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 105,
+    "pass": true
+  },
+  {
+    "id": "pins",
+    "class": "SINGLE",
+    "speed": 4,
+    "firstWinMs": 342,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 105,
+    "pass": true
+  },
+  {
+    "id": "gear",
+    "class": "SINGLE",
+    "speed": 1,
+    "firstWinMs": 492,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 91,
+    "pass": true
+  },
+  {
+    "id": "gear",
+    "class": "SINGLE",
+    "speed": 1.25,
+    "firstWinMs": 500,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 91,
+    "pass": true
+  },
+  {
+    "id": "gear",
+    "class": "SINGLE",
+    "speed": 1.5,
+    "firstWinMs": 517,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 91,
+    "pass": true
+  },
+  {
+    "id": "gear",
+    "class": "SINGLE",
+    "speed": 1.75,
+    "firstWinMs": 525,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 91,
+    "pass": true
+  },
+  {
+    "id": "gear",
+    "class": "SINGLE",
+    "speed": 2,
+    "firstWinMs": 533,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 91,
+    "pass": true
+  },
+  {
+    "id": "gear",
+    "class": "SINGLE",
+    "speed": 2.25,
+    "firstWinMs": 525,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 91,
+    "pass": true
+  },
+  {
+    "id": "gear",
+    "class": "SINGLE",
+    "speed": 2.5,
+    "firstWinMs": 475,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 91,
+    "pass": true
+  },
+  {
+    "id": "gear",
+    "class": "SINGLE",
+    "speed": 2.75,
+    "firstWinMs": 433,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 91,
+    "pass": true
+  },
+  {
+    "id": "gear",
+    "class": "SINGLE",
+    "speed": 3,
+    "firstWinMs": 400,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 91,
+    "pass": true
+  },
+  {
+    "id": "gear",
+    "class": "SINGLE",
+    "speed": 3.25,
+    "firstWinMs": 367,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 91,
+    "pass": true
+  },
+  {
+    "id": "gear",
+    "class": "SINGLE",
+    "speed": 3.5,
+    "firstWinMs": 342,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 91,
+    "pass": true
+  },
+  {
+    "id": "gear",
+    "class": "SINGLE",
+    "speed": 3.75,
+    "firstWinMs": 317,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 91,
+    "pass": true
+  },
+  {
+    "id": "gear",
+    "class": "SINGLE",
+    "speed": 4,
+    "firstWinMs": 300,
+    "secondWinMs": null,
+    "aboveTicks": null,
+    "marginPx": 91,
+    "pass": true
+  },
+  {
+    "id": "tesla",
+    "class": "TALL",
+    "speed": 1,
+    "firstWinMs": 308,
+    "secondWinMs": 267,
+    "aboveTicks": 19,
+    "marginPx": 26,
+    "pass": false
+  },
+  {
+    "id": "tesla",
+    "class": "TALL",
+    "speed": 1.25,
+    "firstWinMs": 325,
+    "secondWinMs": 267,
+    "aboveTicks": 19,
+    "marginPx": 26,
+    "pass": false
+  },
+  {
+    "id": "tesla",
+    "class": "TALL",
+    "speed": 1.5,
+    "firstWinMs": 342,
+    "secondWinMs": 267,
+    "aboveTicks": 19,
+    "marginPx": 26,
+    "pass": false
+  },
+  {
+    "id": "tesla",
+    "class": "TALL",
+    "speed": 1.75,
+    "firstWinMs": 350,
+    "secondWinMs": 267,
+    "aboveTicks": 19,
+    "marginPx": 26,
+    "pass": false
+  },
+  {
+    "id": "tesla",
+    "class": "TALL",
+    "speed": 2,
+    "firstWinMs": 358,
+    "secondWinMs": 267,
+    "aboveTicks": 19,
+    "marginPx": 26,
+    "pass": false
+  },
+  {
+    "id": "tesla",
+    "class": "TALL",
+    "speed": 2.25,
+    "firstWinMs": 367,
+    "secondWinMs": 267,
+    "aboveTicks": 19,
+    "marginPx": 26,
+    "pass": false
+  },
+  {
+    "id": "tesla",
+    "class": "TALL",
+    "speed": 2.5,
+    "firstWinMs": 342,
+    "secondWinMs": 267,
+    "aboveTicks": 19,
+    "marginPx": 26,
+    "pass": false
+  },
+  {
+    "id": "tesla",
+    "class": "TALL",
+    "speed": 2.75,
+    "firstWinMs": 292,
+    "secondWinMs": 267,
+    "aboveTicks": 19,
+    "marginPx": 26,
+    "pass": false
+  },
+  {
+    "id": "tesla",
+    "class": "TALL",
+    "speed": 3,
+    "firstWinMs": 250,
+    "secondWinMs": 267,
+    "aboveTicks": 19,
+    "marginPx": 26,
+    "pass": false
+  },
+  {
+    "id": "tesla",
+    "class": "TALL",
+    "speed": 3.25,
+    "firstWinMs": 208,
+    "secondWinMs": 267,
+    "aboveTicks": 19,
+    "marginPx": 26,
+    "pass": false
+  },
+  {
+    "id": "tesla",
+    "class": "TALL",
+    "speed": 3.5,
+    "firstWinMs": 175,
+    "secondWinMs": 267,
+    "aboveTicks": 19,
+    "marginPx": 26,
+    "pass": false
+  },
+  {
+    "id": "tesla",
+    "class": "TALL",
+    "speed": 3.75,
+    "firstWinMs": 150,
+    "secondWinMs": 267,
+    "aboveTicks": 19,
+    "marginPx": 26,
+    "pass": false
+  },
+  {
+    "id": "tesla",
+    "class": "TALL",
+    "speed": 4,
+    "firstWinMs": 125,
+    "secondWinMs": 267,
+    "aboveTicks": 19,
+    "marginPx": 26,
+    "pass": false
+  },
+  {
+    "id": "server",
+    "class": "TALL",
+    "speed": 1,
+    "firstWinMs": 258,
+    "secondWinMs": 267,
+    "aboveTicks": 17.5,
+    "marginPx": 22,
+    "pass": false
+  },
+  {
+    "id": "server",
+    "class": "TALL",
+    "speed": 1.25,
+    "firstWinMs": 275,
+    "secondWinMs": 267,
+    "aboveTicks": 17.5,
+    "marginPx": 22,
+    "pass": false
+  },
+  {
+    "id": "server",
+    "class": "TALL",
+    "speed": 1.5,
+    "firstWinMs": 300,
+    "secondWinMs": 267,
+    "aboveTicks": 17.5,
+    "marginPx": 22,
+    "pass": false
+  },
+  {
+    "id": "server",
+    "class": "TALL",
+    "speed": 1.75,
+    "firstWinMs": 308,
+    "secondWinMs": 267,
+    "aboveTicks": 17.5,
+    "marginPx": 22,
+    "pass": false
+  },
+  {
+    "id": "server",
+    "class": "TALL",
+    "speed": 2,
+    "firstWinMs": 317,
+    "secondWinMs": 267,
+    "aboveTicks": 17.5,
+    "marginPx": 22,
+    "pass": false
+  },
+  {
+    "id": "server",
+    "class": "TALL",
+    "speed": 2.25,
+    "firstWinMs": 317,
+    "secondWinMs": 267,
+    "aboveTicks": 17.5,
+    "marginPx": 22,
+    "pass": false
+  },
+  {
+    "id": "server",
+    "class": "TALL",
+    "speed": 2.5,
+    "firstWinMs": 325,
+    "secondWinMs": 267,
+    "aboveTicks": 17.5,
+    "marginPx": 22,
+    "pass": false
+  },
+  {
+    "id": "server",
+    "class": "TALL",
+    "speed": 2.75,
+    "firstWinMs": 275,
+    "secondWinMs": 267,
+    "aboveTicks": 17.5,
+    "marginPx": 22,
+    "pass": false
+  },
+  {
+    "id": "server",
+    "class": "TALL",
+    "speed": 3,
+    "firstWinMs": 233,
+    "secondWinMs": 267,
+    "aboveTicks": 17.5,
+    "marginPx": 22,
+    "pass": false
+  },
+  {
+    "id": "server",
+    "class": "TALL",
+    "speed": 3.25,
+    "firstWinMs": 200,
+    "secondWinMs": 267,
+    "aboveTicks": 17.5,
+    "marginPx": 22,
+    "pass": false
+  },
+  {
+    "id": "server",
+    "class": "TALL",
+    "speed": 3.5,
+    "firstWinMs": 167,
+    "secondWinMs": 267,
+    "aboveTicks": 17.5,
+    "marginPx": 22,
+    "pass": false
+  },
+  {
+    "id": "server",
+    "class": "TALL",
+    "speed": 3.75,
+    "firstWinMs": 133,
+    "secondWinMs": 267,
+    "aboveTicks": 17.5,
+    "marginPx": 22,
+    "pass": false
+  },
+  {
+    "id": "server",
+    "class": "TALL",
+    "speed": 4,
+    "firstWinMs": 117,
+    "secondWinMs": 267,
+    "aboveTicks": 17.5,
+    "marginPx": 22,
+    "pass": false
+  },
+  {
+    "id": "stack",
+    "class": "TALL",
+    "speed": 1,
+    "firstWinMs": 300,
+    "secondWinMs": 267,
+    "aboveTicks": 19.5,
+    "marginPx": 28,
+    "pass": false
+  },
+  {
+    "id": "stack",
+    "class": "TALL",
+    "speed": 1.25,
+    "firstWinMs": 317,
+    "secondWinMs": 267,
+    "aboveTicks": 19.5,
+    "marginPx": 28,
+    "pass": false
+  },
+  {
+    "id": "stack",
+    "class": "TALL",
+    "speed": 1.5,
+    "firstWinMs": 342,
+    "secondWinMs": 267,
+    "aboveTicks": 19.5,
+    "marginPx": 28,
+    "pass": false
+  },
+  {
+    "id": "stack",
+    "class": "TALL",
+    "speed": 1.75,
+    "firstWinMs": 350,
+    "secondWinMs": 267,
+    "aboveTicks": 19.5,
+    "marginPx": 28,
+    "pass": false
+  },
+  {
+    "id": "stack",
+    "class": "TALL",
+    "speed": 2,
+    "firstWinMs": 358,
+    "secondWinMs": 267,
+    "aboveTicks": 19.5,
+    "marginPx": 28,
+    "pass": false
+  },
+  {
+    "id": "stack",
+    "class": "TALL",
+    "speed": 2.25,
+    "firstWinMs": 375,
+    "secondWinMs": 267,
+    "aboveTicks": 19.5,
+    "marginPx": 28,
+    "pass": false
+  },
+  {
+    "id": "stack",
+    "class": "TALL",
+    "speed": 2.5,
+    "firstWinMs": 350,
+    "secondWinMs": 267,
+    "aboveTicks": 19.5,
+    "marginPx": 28,
+    "pass": false
+  },
+  {
+    "id": "stack",
+    "class": "TALL",
+    "speed": 2.75,
+    "firstWinMs": 300,
+    "secondWinMs": 267,
+    "aboveTicks": 19.5,
+    "marginPx": 28,
+    "pass": false
+  },
+  {
+    "id": "stack",
+    "class": "TALL",
+    "speed": 3,
+    "firstWinMs": 258,
+    "secondWinMs": 267,
+    "aboveTicks": 19.5,
+    "marginPx": 28,
+    "pass": false
+  },
+  {
+    "id": "stack",
+    "class": "TALL",
+    "speed": 3.25,
+    "firstWinMs": 217,
+    "secondWinMs": 267,
+    "aboveTicks": 19.5,
+    "marginPx": 28,
+    "pass": false
+  },
+  {
+    "id": "stack",
+    "class": "TALL",
+    "speed": 3.5,
+    "firstWinMs": 183,
+    "secondWinMs": 267,
+    "aboveTicks": 19.5,
+    "marginPx": 28,
+    "pass": false
+  },
+  {
+    "id": "stack",
+    "class": "TALL",
+    "speed": 3.75,
+    "firstWinMs": 158,
+    "secondWinMs": 267,
+    "aboveTicks": 19.5,
+    "marginPx": 28,
+    "pass": false
+  },
+  {
+    "id": "stack",
+    "class": "TALL",
+    "speed": 4,
+    "firstWinMs": 133,
+    "secondWinMs": 267,
+    "aboveTicks": 19.5,
+    "marginPx": 28,
+    "pass": false
+  },
+  {
+    "id": "pylon",
+    "class": "TALL",
+    "speed": 1,
+    "firstWinMs": 292,
+    "secondWinMs": 267,
+    "aboveTicks": 18,
+    "marginPx": 24,
+    "pass": false
+  },
+  {
+    "id": "pylon",
+    "class": "TALL",
+    "speed": 1.25,
+    "firstWinMs": 308,
+    "secondWinMs": 267,
+    "aboveTicks": 18,
+    "marginPx": 24,
+    "pass": false
+  },
+  {
+    "id": "pylon",
+    "class": "TALL",
+    "speed": 1.5,
+    "firstWinMs": 333,
+    "secondWinMs": 267,
+    "aboveTicks": 18,
+    "marginPx": 24,
+    "pass": false
+  },
+  {
+    "id": "pylon",
+    "class": "TALL",
+    "speed": 1.75,
+    "firstWinMs": 333,
+    "secondWinMs": 267,
+    "aboveTicks": 18,
+    "marginPx": 24,
+    "pass": false
+  },
+  {
+    "id": "pylon",
+    "class": "TALL",
+    "speed": 2,
+    "firstWinMs": 342,
+    "secondWinMs": 267,
+    "aboveTicks": 18,
+    "marginPx": 24,
+    "pass": false
+  },
+  {
+    "id": "pylon",
+    "class": "TALL",
+    "speed": 2.25,
+    "firstWinMs": 350,
+    "secondWinMs": 267,
+    "aboveTicks": 18,
+    "marginPx": 24,
+    "pass": false
+  },
+  {
+    "id": "pylon",
+    "class": "TALL",
+    "speed": 2.5,
+    "firstWinMs": 333,
+    "secondWinMs": 267,
+    "aboveTicks": 18,
+    "marginPx": 24,
+    "pass": false
+  },
+  {
+    "id": "pylon",
+    "class": "TALL",
+    "speed": 2.75,
+    "firstWinMs": 283,
+    "secondWinMs": 267,
+    "aboveTicks": 18,
+    "marginPx": 24,
+    "pass": false
+  },
+  {
+    "id": "pylon",
+    "class": "TALL",
+    "speed": 3,
+    "firstWinMs": 242,
+    "secondWinMs": 267,
+    "aboveTicks": 18,
+    "marginPx": 24,
+    "pass": false
+  },
+  {
+    "id": "pylon",
+    "class": "TALL",
+    "speed": 3.25,
+    "firstWinMs": 208,
+    "secondWinMs": 267,
+    "aboveTicks": 18,
+    "marginPx": 24,
+    "pass": false
+  },
+  {
+    "id": "pylon",
+    "class": "TALL",
+    "speed": 3.5,
+    "firstWinMs": 175,
+    "secondWinMs": 267,
+    "aboveTicks": 18,
+    "marginPx": 24,
+    "pass": false
+  },
+  {
+    "id": "pylon",
+    "class": "TALL",
+    "speed": 3.75,
+    "firstWinMs": 142,
+    "secondWinMs": 267,
+    "aboveTicks": 18,
+    "marginPx": 24,
+    "pass": false
+  },
+  {
+    "id": "pylon",
+    "class": "TALL",
+    "speed": 4,
+    "firstWinMs": 125,
+    "secondWinMs": 267,
+    "aboveTicks": 18,
+    "marginPx": 24,
+    "pass": false
+  }
+]

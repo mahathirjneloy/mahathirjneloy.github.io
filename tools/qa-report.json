@@ -1,0 +1,249 @@
+{
+  "errors": [],
+  "inputTests": {
+    "duckButtonRemoved": true,
+    "keysHintRemoved": true,
+    "idleControlsLine": true,
+    "reducedMotionToggle": true,
+    "tapGaps": {
+      "40ms": true,
+      "120ms": true,
+      "260ms": true,
+      "380ms": true
+    },
+    "postApexDescentBoost": true,
+    "bufferedGroundDoubleTap": true,
+    "pointerCancelZeroStuck": true,
+    "blurAutoPauseAndResume": true,
+    "goInStageOnOver": true
+  },
+  "viewports": [
+    {
+      "label": "360x640",
+      "dpr": 2,
+      "goClipped": false,
+      "shopClipped": false,
+      "goH": 48,
+      "overflowX": false,
+      "scrollW": 360,
+      "innerW": 360,
+      "tjWidth": 323,
+      "tjHeight": 82,
+      "duckExists": false
+    },
+    {
+      "label": "375x667",
+      "dpr": 2,
+      "goClipped": false,
+      "shopClipped": false,
+      "goH": 48,
+      "overflowX": false,
+      "scrollW": 375,
+      "innerW": 375,
+      "tjWidth": 338,
+      "tjHeight": 72,
+      "duckExists": false
+    },
+    {
+      "label": "390x844",
+      "dpr": 3,
+      "goClipped": false,
+      "shopClipped": false,
+      "goH": 48,
+      "overflowX": false,
+      "scrollW": 390,
+      "innerW": 390,
+      "tjWidth": 353,
+      "tjHeight": 72,
+      "duckExists": false
+    },
+    {
+      "label": "412x915",
+      "dpr": 2,
+      "goClipped": false,
+      "shopClipped": false,
+      "goH": 48,
+      "overflowX": false,
+      "scrollW": 412,
+      "innerW": 412,
+      "tjWidth": 375,
+      "tjHeight": 72,
+      "duckExists": false
+    },
+    {
+      "label": "768x1024",
+      "dpr": 2,
+      "goClipped": false,
+      "shopClipped": false,
+      "goH": 49,
+      "overflowX": false,
+      "scrollW": 768,
+      "innerW": 768,
+      "tjWidth": 721,
+      "tjHeight": 72,
+      "duckExists": false
+    },
+    {
+      "label": "844x390-land",
+      "dpr": 2,
+      "goClipped": false,
+      "shopClipped": false,
+      "goH": 32,
+      "overflowX": false,
+      "scrollW": 844,
+      "innerW": 844,
+      "tjWidth": 168,
+      "tjHeight": 92,
+      "duckExists": false
+    },
+    {
+      "label": "915x412-land",
+      "dpr": 2,
+      "goClipped": false,
+      "shopClipped": false,
+      "goH": 32,
+      "overflowX": false,
+      "scrollW": 915,
+      "innerW": 915,
+      "tjWidth": 168,
+      "tjHeight": 92,
+      "duckExists": false
+    },
+    {
+      "label": "1280x720",
+      "dpr": 1,
+      "goClipped": false,
+      "shopClipped": false,
+      "goH": 49,
+      "overflowX": false,
+      "scrollW": 1280,
+      "innerW": 1280,
+      "tjWidth": 0,
+      "tjHeight": 0,
+      "duckExists": false
+    },
+    {
+      "label": "1920x1080",
+      "dpr": 1,
+      "goClipped": false,
+      "shopClipped": false,
+      "goH": 49,
+      "overflowX": false,
+      "scrollW": 1920,
+      "innerW": 1920,
+      "tjWidth": 0,
+      "tjHeight": 0,
+      "duckExists": false
+    }
+  ],
+  "dprChecks": [],
+  "persistence": {
+    "coins": "450",
+    "skin": "crimson",
+    "best": "888",
+    "name": "LegacyBot",
+    "season": "2",
+    "cfg": "{\"muted\":false,\"masterVol\":0.8,\"sfxVol\":0.85,\"musicVol\":0.28,\"haptics\":true,\"crt\":false,\"reducedMotion\":false}",
+    "hasCookieMirror": true,
+    "coinBadge": "450",
+    "bestHud": "888"
+  },
+  "perf": [
+    {
+      "mode": "auto",
+      "cpuRate": 1,
+      "frames": 100,
+      "avgMs": 16.6,
+      "p95Ms": 16.7,
+      "avgFps": 60.2,
+      "p95Fps": 59.9,
+      "avgJsMs": 2.2,
+      "p95JsMs": 3.5
+    },
+    {
+      "mode": "auto",
+      "cpuRate": 4,
+      "frames": 100,
+      "avgMs": 16.5,
+      "p95Ms": 16.8,
+      "avgFps": 60.6,
+      "p95Fps": 59.5,
+      "avgJsMs": 3.9,
+      "p95JsMs": 8.3
+    },
+    {
+      "mode": "high",
+      "cpuRate": 1,
+      "frames": 100,
+      "avgMs": 16.61,
+      "p95Ms": 16.7,
+      "avgFps": 60.2,
+      "p95Fps": 59.9,
+      "avgJsMs": 2.29,
+      "p95JsMs": 3.4
+    },
+    {
+      "mode": "high",
+      "cpuRate": 4,
+      "frames": 100,
+      "avgMs": 16.58,
+      "p95Ms": 16.8,
+      "avgFps": 60.3,
+      "p95Fps": 59.5,
+      "avgJsMs": 5.8,
+      "p95JsMs": 10.1
+    },
+    {
+      "mode": "med",
+      "cpuRate": 1,
+      "frames": 100,
+      "avgMs": 16.61,
+      "p95Ms": 16.7,
+      "avgFps": 60.2,
+      "p95Fps": 59.9,
+      "avgJsMs": 1.85,
+      "p95JsMs": 2.6
+    },
+    {
+      "mode": "med",
+      "cpuRate": 4,
+      "frames": 100,
+      "avgMs": 16.51,
+      "p95Ms": 16.8,
+      "avgFps": 60.6,
+      "p95Fps": 59.5,
+      "avgJsMs": 5.71,
+      "p95JsMs": 9.7
+    },
+    {
+      "mode": "low",
+      "cpuRate": 1,
+      "frames": 100,
+      "avgMs": 16.54,
+      "p95Ms": 16.7,
+      "avgFps": 60.5,
+      "p95Fps": 59.9,
+      "avgJsMs": 2.33,
+      "p95JsMs": 2.9
+    },
+    {
+      "mode": "low",
+      "cpuRate": 4,
+      "frames": 100,
+      "avgMs": 16.92,
+      "p95Ms": 16.8,
+      "avgFps": 59.1,
+      "p95Fps": 59.5,
+      "avgJsMs": 6.53,
+      "p95JsMs": 9.9
+    }
+  ],
+  "heap": {
+    "beforeMB": 12.04,
+    "afterMB": 12.83
+  },
+  "offline": {
+    "playable": true,
+    "errors": []
+  }
+}
